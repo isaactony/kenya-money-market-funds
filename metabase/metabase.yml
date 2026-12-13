@@ -1,0 +1,374 @@
+# The Metabase layer as code. Deployed by `python -I metabase/deploy.py --prune` after `metabase/connect.py`.
+#
+# Shorthand the deployer expands:
+#   "@column"          → a field ref on the question's model, typed from that model's columns
+#   "@column|quarter"  → the same with a temporal unit
+#   "metric:Name"      → one of the metrics below
+#   source: model:Name → built on that model in Metabase's visual editor
+# Questions with `sql:` are native SQL against the marts schema.
+
+collection: Kenya money market funds
+
+models:
+  - name: Scheme assets
+    description: >-
+      Each unit trust scheme's assets at the end of each quarter, from the CMA's quarterly statistical bulletins. Where a
+      quarter was printed twice, the later (revised) printing is used.
+    sql: select quarter_end, scheme, aum_bn, share, rank_in_quarter, change_bn, source_bulletin from marts.mart_scheme_quarterly
+    columns:
+      quarter_end:     {type: Date, name: Quarter ending}
+      scheme:          {type: Text, name: Scheme, semantic: Category}
+      aum_bn:          {type: Decimal, name: Assets (KSh bn), settings: {decimals: 2}}
+      share:           {type: Decimal, name: Share of industry, settings: {number_style: percent, decimals: 1}}
+      rank_in_quarter: {type: Integer, name: Rank}
+      change_bn:       {type: Decimal, name: Change on quarter (KSh bn), settings: {decimals: 2}}
+      source_bulletin: {type: Text, name: Bulletin}
+
+  - name: Checks
+    description: Every consistency check run on the CMA's bulletins and CIS reports, with the reason for each failure.
+    sql: select check_name, source_file, period, item, expected, actual, status, explanation from marts.mart_checks
+    columns:
+      check_name:  {type: Text, name: Check, semantic: Category}
+      source_file: {type: Text, name: Document}
+      period:      {type: Date, name: Period}
+      item:        {type: Text, name: Item}
+      expected:    {type: Decimal, name: Expected}
+      actual:      {type: Decimal, name: Actual}
+      status:      {type: Text, name: Status, semantic: Category}
+      explanation: {type: Text, name: Why}
+
+metrics:
+  - name: Scheme assets (KSh bn)
+    model: Scheme assets
+    description: Assets summed over schemes, in KSh billion.
+    aggregation: [sum, "@aum_bn"]
+
+dashboards:
+
+  # -------------------------------------------------------------------------------------------
+  - name: Industry overview
+    description: How big Kenya's unit trust industry is, and how its money splits between money market, fixed income, equity and special funds.
+    cards:
+      - name: Assets under management, June 2026
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select round(total_aum_bn, 1) as "KSh bn" from marts.mart_industry_quarterly order by quarter_end desc limit 1
+      - name: Money market share, June 2026
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select money_market_share as "Share" from marts.mart_industry_quarterly order by quarter_end desc limit 1
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Growth in the last year
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: |
+          select max(total_aum_bn) filter (where quarter_end = '2026-06-30') / max(total_aum_bn) filter (where quarter_end = '2025-06-30') - 1 as "Growth"
+          from marts.mart_industry_quarterly
+        viz: {column_settings: {'["name","Growth"]': {number_style: percent, decimals: 0}}}
+      - name: Schemes reporting, June 2026
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select schemes as "Schemes" from marts.mart_concentration order by quarter_end desc limit 1
+      - name: Assets by type of fund
+        display: area
+        layout: [0, 3, 16, 9]
+        sql: |
+          select quarter_end as "Quarter", money_market_bn as "Money market", fixed_income_bn as "Fixed income",
+                 everything_else_bn as "Special and other", equity_bn as "Equity"
+          from marts.mart_industry_quarterly where money_market_bn is not null order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Money market", "Fixed income", "Special and other", "Equity"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh bn"
+          series_settings:
+            Money market: {color: "#2370cd"}
+            Fixed income: {color: "#84b9f3"}
+            Special and other: {color: "#f47230"}
+            Equity: {color: "#c9c9c6"}
+      - name: Where the growth since 2021 went
+        display: waterfall
+        layout: [16, 3, 8, 9]
+        sql: |
+          with a as (select * from marts.mart_industry_quarterly where quarter_end = '2021-12-31'),
+               b as (select * from marts.mart_industry_quarterly where quarter_end = '2026-06-30')
+          select 'Dec 2021' as "Step", 1 as o, a.total_aum_bn as "KSh bn" from a
+          union all select 'Money market', 2, b.money_market_bn - a.money_market_bn from a, b
+          union all select 'Special and other', 3, b.everything_else_bn - a.everything_else_bn from a, b
+          union all select 'Fixed income', 4, b.fixed_income_bn - a.fixed_income_bn from a, b
+          union all select 'Equity', 5, b.equity_bn - a.equity_bn from a, b
+          order by o
+        viz:
+          graph.dimensions: ["Step"]
+          graph.metrics: ["KSh bn"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          waterfall.show_total: true
+          waterfall.increase_color: "#2370cd"
+      - name: Share of assets by type of fund
+        display: line
+        layout: [0, 12, 12, 8]
+        sql: |
+          select quarter_end as "Quarter", money_market_share as "Money market", fixed_income_share as "Fixed income",
+                 everything_else_share as "Special and other"
+          from marts.mart_industry_quarterly where money_market_bn is not null order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Money market", "Fixed income", "Special and other"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Money market"]': {number_style: percent}, '["name","Fixed income"]': {number_style: percent},
+                            '["name","Special and other"]': {number_style: percent}}
+          series_settings:
+            Money market: {color: "#2370cd"}
+            Fixed income: {color: "#84b9f3"}
+            Special and other: {color: "#f47230"}
+      - name: Total assets, reported and in June 2026 shillings
+        display: line
+        layout: [12, 12, 12, 8]
+        sql: |
+          select quarter_end as "Quarter", total_aum_bn as "As reported", total_aum_real_bn as "June 2026 shillings"
+          from marts.mart_industry_quarterly order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["As reported", "June 2026 shillings"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "KSh bn"
+          series_settings:
+            As reported: {color: "#2370cd"}
+            June 2026 shillings: {color: "#666666"}
+      - name: What the schemes held
+        display: bar
+        layout: [0, 20, 24, 9]
+        sql: |
+          select to_char(quarter_end, 'YYYY "Q"Q') as "Quarter",
+                 case when asset_class in ('government_securities') then 'Government securities'
+                      when asset_class = 'fixed_deposits' then 'Fixed deposits'
+                      when asset_class = 'cash_and_demand_deposits' then 'Cash and demand deposits'
+                      when asset_class = 'offshore' then 'Offshore'
+                      else 'Everything else' end as "Asset class",
+                 sum(share) as "Share"
+          from marts.mart_asset_mix group by 1, 2 order by 1
+        viz:
+          graph.dimensions: ["Quarter", "Asset class"]
+          graph.metrics: ["Share"]
+          stackable.stack_type: normalized
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Government securities: {color: "#2370cd"}
+            Fixed deposits: {color: "#84b9f3"}
+            Cash and demand deposits: {color: "#b6d5f8"}
+            Offshore: {color: "#f47230"}
+            Everything else: {color: "#c9c9c6"}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Who holds the money
+    description: The schemes and money market funds that hold Kenyans' unit trust savings, and how concentrated the industry is.
+    parameters:
+      - {name: Scheme, slug: scheme, type: string/=, field: scheme, model: Scheme assets}
+    cards:
+      - name: Schemes, June 2026
+        display: table
+        layout: [0, 0, 9, 13]
+        sql: |
+          select rank_in_quarter as "#", scheme as "Scheme", round(aum_bn, 1) as "KSh bn", share as "Share",
+                 round(change_bn, 1) as "Change on quarter"
+          from marts.mart_scheme_quarterly where quarter_end = '2026-06-30' order by 1
+        heatmap_columns: ["KSh bn"]
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Share of the six largest schemes
+        display: line
+        layout: [9, 0, 15, 7]
+        sql: |
+          select quarter_end as "Quarter", case when scheme = 'Standard Investment Bank' then 'Mansa-X (SIB)' else scheme end as "Scheme", share as "Share"
+          from marts.mart_scheme_quarterly
+          where scheme in (select scheme from marts.mart_scheme_quarterly where quarter_end = '2026-06-30' order by aum_bn desc limit 6)
+            and quarter_end >= '2019-12-31'
+          order by 1
+        viz:
+          graph.dimensions: ["Quarter", "Scheme"]
+          graph.metrics: ["Share"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Share"]': {number_style: percent}}
+      - name: Largest scheme and largest three
+        display: line
+        layout: [9, 7, 15, 6]
+        sql: |
+          select quarter_end as "Quarter", top_scheme_share as "Largest scheme", top_three_share as "Largest three"
+          from marts.mart_concentration order by 1
+        viz:
+          graph.dimensions: ["Quarter"]
+          graph.metrics: ["Largest scheme", "Largest three"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Largest scheme"]': {number_style: percent}, '["name","Largest three"]': {number_style: percent}}
+          series_settings:
+            Largest scheme: {color: "#2370cd"}
+            Largest three: {color: "#84b9f3"}
+      - name: Scheme assets over time
+        source: model:Scheme assets
+        display: line
+        layout: [0, 13, 12, 8]
+        query:
+          aggregation: ["metric:Scheme assets (KSh bn)"]
+          breakout: ["@quarter_end|quarter"]
+        viz: {graph.x_axis.title_text: "", graph.y_axis.title_text: "KSh bn", graph.colors: ["#2370cd"]}
+      - name: Money market funds, June 2026
+        display: row
+        layout: [12, 13, 12, 14]
+        sql: |
+          select fund as "Fund", aum_bn as "KSh bn" from marts.mart_mmf_funds
+          where quarter_end = '2026-06-30' order by aum_bn desc limit 20
+        viz: {graph.dimensions: ["Fund"], graph.metrics: ["KSh bn"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {KSh bn: {color: "#2370cd"}}}
+      - name: Herfindahl index of schemes
+        display: line
+        layout: [0, 21, 12, 6]
+        sql: select quarter_end as "Quarter", round(hhi) as "HHI" from marts.mart_concentration order by 1
+        viz: {graph.dimensions: ["Quarter"], graph.metrics: ["HHI"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              series_settings: {HHI: {color: "#84b9f3"}}}
+      - name: Money market funds that grew most, March 2025 to June 2026
+        display: table
+        layout: [0, 27, 24, 8]
+        sql: |
+          select max(fund) filter (where quarter_end = '2026-06-30') as "Fund", max(scheme) as "Scheme", max(currency) as "Currency",
+                 round(sum(aum_bn) filter (where quarter_end = '2025-03-31'), 2) as "March 2025",
+                 round(sum(aum_bn) filter (where quarter_end = '2026-06-30'), 2) as "June 2026",
+                 round(coalesce(sum(aum_bn) filter (where quarter_end = '2026-06-30'), 0)
+                       - coalesce(sum(aum_bn) filter (where quarter_end = '2025-03-31'), 0), 2) as "Change"
+          from marts.mart_mmf_funds group by fund_key order by 6 desc nulls last
+        heatmap_columns: ["Change"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Yields and rates
+    description: What money market funds earned against the 91-day Treasury bill, bank savings and inflation.
+    cards:
+      - name: 91-day T-bill, September 2026
+        display: scalar
+        layout: [0, 0, 8, 3]
+        sql: select tbill_91 / 100 as "Rate" from marts.mart_rates_monthly where tbill_91 is not null order by month desc limit 1
+        viz: {column_settings: {'["name","Rate"]': {number_style: percent, decimals: 2}}}
+      - name: Inflation, September 2026
+        display: scalar
+        layout: [8, 0, 8, 3]
+        sql: select inflation / 100 as "Rate" from marts.mart_rates_monthly where inflation is not null order by month desc limit 1
+        viz: {column_settings: {'["name","Rate"]': {number_style: percent, decimals: 1}}}
+      - name: Last average fund yield the CMA printed
+        display: scalar
+        layout: [16, 0, 8, 3]
+        sql: |
+          select effective_annual_rate_pct / 100 as "Yield" from marts.mart_mmf_yields
+          where currency = 'KES' and not repeats_previous_report order by report_period desc limit 1
+        viz: {column_settings: {'["name","Yield"]': {number_style: percent, decimals: 2}}}
+      - name: T-bill, savings and inflation
+        display: line
+        layout: [0, 3, 24, 9]
+        sql: |
+          select month as "Month", tbill_91 as "91-day T-bill", savings as "Bank savings", deposit as "Bank deposits", inflation as "Inflation"
+          from marts.mart_rates_monthly order by 1
+        viz:
+          graph.dimensions: ["Month"]
+          graph.metrics: ["91-day T-bill", "Bank savings", "Bank deposits", "Inflation"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "% a year"
+          series_settings:
+            91-day T-bill: {color: "#2370cd"}
+            Bank savings: {color: "#f47230"}
+            Bank deposits: {color: "#84b9f3"}
+            Inflation: {color: "#666666"}
+      - name: Real rates after inflation
+        display: bar
+        layout: [0, 12, 14, 8]
+        sql: |
+          select date_trunc('year', month)::date as "Year", round(avg(real_tbill_91), 2) as "T-bill", round(avg(real_savings), 2) as "Savings"
+          from marts.mart_rates_monthly where inflation is not null group by 1 order by 1
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["T-bill", "Savings"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "points over inflation"
+          series_settings:
+            T-bill: {color: "#2370cd"}
+            Savings: {color: "#f47230"}
+      - name: The CMA's average fund yields
+        display: table
+        layout: [14, 12, 10, 8]
+        sql: |
+          select to_char(as_of, 'Mon YYYY') as "Observed", currency as "Fund", effective_annual_rate_pct as "Yield %",
+                 tbill_91 as "T-bill %", round(yield_over_tbill, 2) as "Over T-bill"
+          from marts.mart_mmf_yields where not repeats_previous_report order by currency, as_of
+        heatmap_columns: ["Over T-bill"]
+      - name: Months the bulletins printed differently
+        display: bar
+        layout: [0, 20, 24, 7]
+        sql: |
+          select date_trunc('year', period)::date as "Year", count(*) filter (where restated) as "Months restated"
+          from marts.mart_restatements where dataset = 'interest rate' and item = 'tbill_91' group by 1 order by 1
+        viz: {graph.dimensions: ["Year"], graph.metrics: ["Months restated"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              series_settings: {Months restated: {color: "#f47230"}}}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Checking the CMA's documents
+    description: Checks on 70 bulletins and 27 CIS reports, the figures the CMA revised, and which documents cover which quarters.
+    parameters:
+      - {name: Check, slug: check, type: string/=, field: check_name, model: Checks}
+    cards:
+      - name: Checks by type
+        display: table
+        layout: [0, 0, 12, 7]
+        sql: |
+          select check_name as "Check", count(*) as "Run", count(*) filter (where status = 'pass') as "Passed",
+                 count(*) filter (where status = 'explained') as "Failed, explained"
+          from marts.mart_checks group by 1 order by 2 desc
+        heatmap_columns: ["Failed, explained"]
+      - name: Revised figures by dataset
+        display: bar
+        layout: [12, 0, 12, 7]
+        sql: |
+          select dataset as "Dataset", count(*) filter (where restated) as "Revised", count(*) filter (where not restated) as "Same every time"
+          from marts.mart_restatements group by 1 order by 1
+        viz:
+          graph.dimensions: ["Dataset"]
+          graph.metrics: ["Revised", "Same every time"]
+          stackable.stack_type: normalized
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Revised: {color: "#f47230"}
+            Same every time: {color: "#c9c9c6"}
+      - name: Failed checks and why
+        source: model:Checks
+        display: table
+        layout: [0, 7, 24, 9]
+        query:
+          fields: ["@check_name", "@source_file", "@period", "@item", "@explanation"]
+          filter: ["!=", "@status", "pass"]
+          order-by: [["asc", "@period"]]
+      - name: Fund figures revised in a later document
+        display: table
+        layout: [0, 16, 24, 7]
+        sql: |
+          select period as "Quarter", dataset as "Dataset", item as "Item", first_file as "First printed in",
+                 round(first_printed / 1e9, 3) as "First (KSh bn)", last_file as "Last printed in",
+                 round(last_printed / 1e9, 3) as "Last (KSh bn)", round(100 * revision, 2) as "Change %"
+          from marts.mart_restatements where restated and dataset <> 'interest rate' order by abs(revision) desc
+      - name: Quarters covered, by document and year
+        display: table
+        layout: [0, 23, 24, 8]
+        sql: |
+          select dataset as "Dataset",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2017) as "2017",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2018) as "2018",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2019) as "2019",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2020) as "2020",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2021) as "2021",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2022) as "2022",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2023) as "2023",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2024) as "2024",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2025) as "2025",
+                 count(*) filter (where covered and extract(year from quarter_end) = 2026) as "2026"
+          from marts.mart_source_coverage group by 1 order by 1
+        heatmap_columns: ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]

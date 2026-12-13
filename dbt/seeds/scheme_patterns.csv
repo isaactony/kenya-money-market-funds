@@ -1,0 +1,50 @@
+pattern,scheme,note
+^(TOTAL|Total)( AUM)?$,__total__,The total row
+^(ABSA|Absa),Absa,
+^(African Alliance|AA Kenya),African Alliance,AA Kenya is how the 2025 and 2026 CIS reports name its money market fund
+^Alpha Africa,Alpha Africa,
+^Amana,Amana,
+^Apollo,Apollo,
+^Arvocap,Arvocap,
+^(Britam|British American),Britam,Printed as British American Unit Trust Scheme until 2024
+^Capital A,Capital A,
+^(CBA|Commercial Bank of Africa|NCBA),NCBA,CBA's scheme carries on as NCBA's after the 2019 merger of CBA and NIC
+^CIC,CIC,
+^(Co-op|Coop),Co-op,
+^CPF,CPF,
+^Cytonn,Cytonn,Printed as Cytonn Money Market Fund until 2021
+^Dry Associates,Dry Associates,
+^(EIB|Equity Investment Bank),Equity Investment Bank,
+^Enwealth,Enwealth,
+^Etica,Etica,
+^Faida,Faida,
+^Faulu,Faulu,
+^Gen ?Africa,GenAfrica,
+^(Genghis|GenCap),Genghis,GenCap Hela is Genghis Capital's money market fund
+^Globetec,Globetec,
+^Gulf[Cc]ap,Gulfcap,
+^ICEA,ICEA Lion,
+^Jaza,Jaza,
+^Jubilee,Jubilee,
+^KCB,KCB,
+^Kibaba,Kibaba,
+^Kuza,Kuza,
+^Lofty,Lofty-Corban,
+^Madison,Madison,
+^Mali,Mali,
+^(Mansa|Standard Investment),Standard Investment Bank,The Mansa-X special fund sits in Standard Investment Bank's scheme
+^Mayfair,Mayfair,
+^(MyXeno|XENO),Xeno,
+^Nabo,Nabo,
+^Old Mutual,Old Mutual,
+^Orient,Orient,
+^Sanlam,Sanlam,SanlamAllianz from 2025
+^Seriani,Seriani,
+^Spearhead,Spearhead,
+^Stanbic,Stanbic,
+^Stanlib,Stanlib,Stanlib Kenya's funds moved to ICEA Lion in 2020
+^Taifa,Taifa,
+^VCG,VCG,
+^Wanafunzi,Wanafunzi,
+^Ziidi,Ziidi,"Ziidi's money market, Shariah and Biashara funds are each printed as a scheme of their own"
+^Zimele,Zimele,

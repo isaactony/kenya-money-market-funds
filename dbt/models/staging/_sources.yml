@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Source files as delivered, every value as text. Loaded by ingest/load_raw.py.
+    tables:
+      - name: cma_documents
+        description: The download manifest for the CMA's quarterly statistical bulletins and soundness reports, with sizes and SHA-256 hashes.
+      - name: cis_reports
+        description: >
+          The download manifest for the CMA's quarterly collective investment scheme reports. The CMA publishes these on
+          cmarcp.or.ke, whose certificate expired in October 2026, so each comes from the Internet Archive copy named here.
+      - name: bulletin_rates
+        description: >
+          Every row of the bulletins' "selected weighted average monthly rates" table, one row per month and rate,
+          with the quarter heading it was printed under and its position in the table.
+      - name: bulletin_scheme_aum
+        description: Every row of the bulletins' collective investment scheme table, one row per amount, with the column it sat in.
+      - name: bulletin_asset_classes
+        description: Every row of the bulletins' asset-class table, with the text-only lines around it because labels wrap.
+      - name: cis_cells
+        description: >
+          Every shilling amount in the CIS reports, with the table captions around it and the quarter or column
+          name in the header above it. extract_cis.py does not interpret the tables, dbt does.
+      - name: cis_yields
+        description: The "Average Yield of Money Market Funds" table, which only the 2019 and early 2020 CIS reports carry.
+      - name: imf_interest_rates
+        description: Kenya's monthly interest rates from the IMF's MFS_IR dataset, which the IMF collects from the Central Bank of Kenya.
+      - name: imf_cpi
+        description: Kenya's consumer price index, all items, monthly, from the IMF CPI dataset.

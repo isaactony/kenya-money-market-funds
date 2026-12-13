@@ -1,0 +1,1883 @@
+dataset,item,period,printings,distinct_values,first_printed,last_printed,first_file,last_file,restated
+fund type,equity,2018-09-30,3,2,5410019716.56,5410019717,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,f
+fund type,equity,2018-12-31,4,2,4695075836.45,4695075836,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,f
+fund type,equity,2019-03-31,6,2,4658258533.08,4658258533,cis_CIS_REPORTS_QUARTER_3.pdf,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,f
+fund type,equity,2019-06-30,6,1,1204724256,1204724256,cis_CollectiveInvestmentSchemesReport30june2019.pdf,cis_CollectiveInvestmentSchemesQ4_2020.pdf,f
+fund type,equity,2019-09-30,7,1,4082779226,4082779226,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,cis_Collective_Investment_Schemes_Q1-2021.pdf,f
+fund type,equity,2019-12-31,5,2,4485212288.94,4485212289,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,cis_Collective_Investment_Schemes_Q1-2021.pdf,f
+fund type,equity,2020-03-31,5,1,3631593877,3631593877,cis_COLLECTIVEINVESTMENTSCHEMESQ1_2020.pdf,cis_Collective_Investment_Schemes_Q1-2021.pdf,f
+fund type,equity,2020-06-30,5,1,3630307774,3630307774,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,cis_Collective_Investment_Schemes_Q4-2021.pdf,f
+fund type,equity,2020-09-30,4,2,3545314095.64,3545314096,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q3_2020.pdf,cis_Collective_Investment_Schemes_Q4-2021.pdf,f
+fund type,equity,2020-12-31,4,1,3560319358,3560319358,cis_CollectiveInvestmentSchemesQ4_2020.pdf,cis_Collective_Investment_Schemes_Q2-2022.pdf,f
+fund type,equity,2021-03-31,4,1,3548600902,3548600902,cis_Collective_Investment_Schemes_Q1-2021.pdf,cis_Collective_Investment_Schemes_Q3-2022.pdf,f
+fund type,equity,2021-06-30,4,1,3704431723,3704431723,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_Collective_Investment_Schemes_Q3-2022.pdf,f
+fund type,equity,2021-09-30,4,1,3572757749,3572757749,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_Collective_Investment_Schemes_Q3-2022.pdf,f
+fund type,equity,2021-12-31,5,1,3454201185,3454201185,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_Collective_Investment_Schemes_Q1-2023.pdf,f
+fund type,equity,2022-03-31,5,1,3237957394,3237957394,cis_Collective_Investment_Schemes_Q1-2022.pdf,cis_CIS_Report_Q2-2023.pdf,f
+fund type,equity,2022-06-30,7,2,3021162386,2926663662,cis_Collective_Investment_Schemes_Q2-2022.pdf,cis_CIS_Report_Q1-2024.pdf,t
+fund type,equity,2022-09-30,7,2,2982819789,2982819800,cis_Collective_Investment_Schemes_Q3-2022.pdf,cis_CIS_Report_Q2-2024-3.pdf,f
+fund type,equity,2022-12-31,8,1,2946375439,2946375439,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2023-03-31,9,1,2820259185,2820259185,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2023-06-30,8,1,2644763119,2644763119,cis_CIS_Report_Q2-2023.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2023-09-30,7,1,2495508912,2495508912,cis_CIS_Report_Q3-2023.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2023-12-31,6,1,2452300062,2452300062,cis_Collective-Investment-Scheme-Q4-2023.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2024-03-31,5,1,2677685280,2677685280,cis_CIS_Report_Q1-2024.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2024-06-30,4,1,2636551455,2636551455,cis_CIS_Report_Q2-2024-3.pdf,cis_CIS_Report_Q3-2024.pdf,f
+fund type,equity,2024-09-30,3,1,2345491045,2345491045,cis_CIS_Report_Q3-2024.pdf,cis_CIS_Report_Q4_2024.pdf,f
+fund type,equity,2024-12-31,2,1,2473709559,2473709559,cis_CIS_Report_Q4_2024.pdf,cis_CIS_Report_Q1_2025.pdf,f
+fund type,equity,2025-03-31,2,1,2488108110,2488108110,cis_CIS_Report_Q1_2025.pdf,cis_CIS_Report_Q2-2025.pdf,f
+fund type,equity,2025-06-30,2,1,2886528540,2886528540,cis_CIS_Report_Q2-2025.pdf,cis_CMACISReportQ32025.pdf,f
+fund type,equity,2025-09-30,2,1,3324675656,3324675656,cis_CMACISReportQ32025.pdf,cis_CIS_Report_Q4-2025.pdf,f
+fund type,fixed_income,2018-09-30,3,2,1713415804.95,1713415805,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,f
+fund type,fixed_income,2018-12-31,4,2,1741105684.54,1741105685,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,f
+fund type,fixed_income,2019-03-31,6,2,1873851085.91,1873851086,cis_CIS_REPORTS_QUARTER_3.pdf,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,f
+fund type,fixed_income,2019-06-30,6,1,4523893045,4523893045,cis_CollectiveInvestmentSchemesReport30june2019.pdf,cis_CollectiveInvestmentSchemesQ4_2020.pdf,f
+fund type,fixed_income,2019-09-30,9,1,1330553917,1330553917,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,cis_CIS_Report_Q1_2025.pdf,f
+fund type,fixed_income,2019-12-31,12,2,1312040552.56,1312040553,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,cis_CMACISReportQ32025.pdf,f
+fund type,fixed_income,2020-03-31,13,1,1166477163,1166477163,cis_COLLECTIVEINVESTMENTSCHEMESQ1_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2020-06-30,13,1,1245625430,1245625430,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2020-09-30,12,2,1325413229.44,1325413229,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q3_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2020-12-31,12,1,1341023183,1341023183,cis_CollectiveInvestmentSchemesQ4_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2021-03-31,12,1,1542857845,1542857845,cis_Collective_Investment_Schemes_Q1-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2021-06-30,12,1,1690392558,1690392558,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2021-09-30,12,1,2119804621,2119804621,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2021-12-31,13,1,3710345355,3710345355,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2022-03-31,13,1,19287541067,19287541067,cis_Collective_Investment_Schemes_Q1-2022.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2022-06-30,15,2,19385956672,19385956672,cis_Collective_Investment_Schemes_Q2-2022.pdf,cis_CISReportQ2-2026.pdf,t
+fund type,fixed_income,2022-09-30,15,2,21220345160,21220345186,cis_Collective_Investment_Schemes_Q3-2022.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2022-12-31,16,1,22723035030,22723035030,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2023-03-31,17,1,27804989965,27804989965,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2023-06-30,16,1,30134106654,30134106654,cis_CIS_Report_Q2-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2023-09-30,15,1,37790226569,37790226569,cis_CIS_Report_Q3-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2023-12-31,14,1,44445091990,44445091990,cis_Collective-Investment-Scheme-Q4-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2024-03-31,13,1,45836115363,45836115363,cis_CIS_Report_Q1-2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2024-06-30,11,1,52076038407,52076038407,cis_CIS_Report_Q2-2024-3.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2024-09-30,9,1,53527238648,53527238648,cis_CIS_Report_Q3-2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2024-12-31,7,1,66782903465,66782903465,cis_CIS_Report_Q4_2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2025-03-31,6,1,85749049158,85749049158,cis_CIS_Report_Q1_2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2025-06-30,5,1,105625739527,105625739527,cis_CIS_Report_Q2-2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2025-09-30,4,1,136764408704,136764408704,cis_CMACISReportQ32025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2025-12-31,2,1,164392093137,164392093137,cis_CIS_Report_Q4-2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2026-03-31,2,1,198991286618,198991286618,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,fixed_income,2026-06-30,2,1,228110207096,228110207096,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2018-09-30,3,2,47750892228.11,47750892228,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,f
+fund type,money_market,2018-12-31,4,2,51019498734.59,51019498735,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,f
+fund type,money_market,2019-03-31,6,2,53489232333.90,53489232334,cis_CIS_REPORTS_QUARTER_3.pdf,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,f
+fund type,money_market,2019-06-30,6,1,56520581916,56520581916,cis_CollectiveInvestmentSchemesReport30june2019.pdf,cis_CollectiveInvestmentSchemesQ4_2020.pdf,f
+fund type,money_market,2019-09-30,9,1,62385693970,62385693970,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,cis_CIS_Report_Q1_2025.pdf,f
+fund type,money_market,2019-12-31,12,2,66192957196.48,66192957196,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,cis_CMACISReportQ32025.pdf,f
+fund type,money_market,2020-03-31,13,1,67358033248,67358033248,cis_COLLECTIVEINVESTMENTSCHEMESQ1_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2020-06-30,13,1,78936185369,78936185369,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q2-2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2020-09-30,12,2,88423637184.42,88423637184,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q3_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2020-12-31,12,1,93858946658,93858946658,cis_CollectiveInvestmentSchemesQ4_2020.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2021-03-31,12,1,99806604615,99806604615,cis_Collective_Investment_Schemes_Q1-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2021-06-30,12,1,98290393147,98290393147,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2021-09-30,12,1,113968534172,113968534172,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2021-12-31,13,1,121423675736,121423675736,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2022-03-31,13,1,109544566658,109544566658,cis_Collective_Investment_Schemes_Q1-2022.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2022-06-30,15,2,113858386733,113858386733,cis_Collective_Investment_Schemes_Q2-2022.pdf,cis_CISReportQ2-2026.pdf,t
+fund type,money_market,2022-09-30,15,2,121265536851,121265536871,cis_Collective_Investment_Schemes_Q3-2022.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2022-12-31,16,1,123801746036,123801746036,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2023-03-31,17,1,123035331002,123035331002,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2023-06-30,16,2,131590033133,131608978562,cis_CIS_Report_Q2-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2023-09-30,15,1,136998883433,136998883433,cis_CIS_Report_Q3-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2023-12-31,14,1,140773661574,140773661574,cis_Collective-Investment-Scheme-Q4-2023.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2024-03-31,13,1,148615653431,148615653431,cis_CIS_Report_Q1-2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2024-06-30,11,1,171180569603,171180569603,cis_CIS_Report_Q2-2024-3.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2024-09-30,9,1,196790306572,196790306572,cis_CIS_Report_Q3-2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2024-12-31,7,1,246845701303,246845701303,cis_CIS_Report_Q4_2024.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2025-03-31,6,1,319747056107,319747056107,cis_CIS_Report_Q1_2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2025-06-30,5,1,372809703930,372809703930,cis_CIS_Report_Q2-2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2025-09-30,4,1,400015393143,400015393143,cis_CMACISReportQ32025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2025-12-31,2,2,423664227355,423732454079,cis_CIS_Report_Q4-2025.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2026-03-31,2,2,442223145732,442223145732,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+fund type,money_market,2026-06-30,2,1,459874570485,459874570485,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2018-03-31,24,2,56642056226.72,56642056226,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2018-06-30,24,2,56771038621.28,56771038621,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2018-09-30,24,2,58518320339.29,58518320339,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2018-12-31,24,2,61038764434.77,61038764434,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2019-03-31,24,2,63779326870.23,63779326870,cis_CIS_REPORTS_QUARTER_3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2019-06-30,23,2,66330132999.45,66330132999,cis_CollectiveInvestmentSchemesReport30june2019.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2019-09-30,24,2,71383145552.38,71383145552,cis_CollectiveInvestmentSchemesReport_Q3_2019.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2019-12-31,28,2,76098353091.34,76098353091,cis_CollectiveInvestmentSchemesReportQ42019Final.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2020-03-31,28,1,76344340590,76344340590,cis_COLLECTIVEINVESTMENTSCHEMESQ1_2020.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2020-06-30,25,1,88095105789,88095105789,cis_CollectiveInvestmentSchemesQ4_2020.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2020-09-30,26,2,97998601607,97998549395,cis_COLLECTIVE_INVESTMENT_SCHEMES_Q3_2020.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2020-12-31,25,1,104714877486,104714877486,cis_CollectiveInvestmentSchemesQ4_2020.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2021-03-31,24,1,111085289898,111085289898,cis_Collective_Investment_Schemes_Q1-2021.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2021-06-30,23,1,117771817966,117771817966,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2021-09-30,23,1,126047735882,126047735882,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2021-12-31,23,1,134668490786,134668490786,cis_Collective_Investment_Schemes_Q4-2021.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2022-03-31,22,1,140666984795,140666984795,cis_Collective_Investment_Schemes_Q1-2022.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2022-06-30,21,2,144987531450,145767496722,cis_Collective_Investment_Schemes_Q2-2022.pdf,cis_CISReportQ2-2026.pdf,t
+industry total,total,2022-09-30,20,2,155902641685,155568506453,cis_Collective_Investment_Schemes_Q3-2022.pdf,cis_CISReportQ2-2026.pdf,t
+industry total,total,2022-12-31,19,1,161004846353,161004846353,cis_Collective_Investment_Schemes_Q4-2022.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2023-03-31,18,1,164276028462,164276028462,cis_Collective_Investment_Schemes_Q1-2023.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2023-06-30,17,2,175966720873,175985666302,cis_CIS_Report_Q2-2023.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2023-09-30,16,1,206660193500,206660193500,cis_CIS_Report_Q3-2023.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2023-12-31,15,1,215054231777,215054231777,cis_Collective-Investment-Scheme-Q4-2023.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2024-03-31,14,1,225361358760,225361358760,cis_CIS_Report_Q1-2024.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2024-06-30,12,1,254059658387,254059658387,cis_CIS_Report_Q2-2024-3.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2024-09-30,10,1,316378602240,316378602240,cis_CIS_Report_Q3-2024.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2024-12-31,8,1,389152818812,389152818812,cis_CIS_Report_Q4_2024.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2025-03-31,6,1,496214799724,496214799724,cis_CIS_Report_Q1_2025.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2025-06-30,4,1,596343698237,596343698237.00,cis_CIS_Report_Q2-2025.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2025-09-30,3,1,679609146249,679609146249.00,cis_CMACISReportQ32025.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2025-12-31,2,2,756266989927.85,756266989927.85,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2026-03-31,2,2,851708510285,851708510285,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+industry total,total,2026-06-30,2,2,948701982032,948701982032,cis_CISReportQ2-2026.pdf,cis_CISReportQ2-2026.pdf,f
+interest rate,cbr,2012-01-01,3,1,18.00,18.00,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,cbr,2012-02-01,3,1,18.00,18.00,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,cbr,2012-04-01,3,1,18.00,18.00,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,cbr,2012-05-01,3,1,18.00,18.00,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,cbr,2012-06-01,3,1,18.00,18.00,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,cbr,2012-07-01,3,2,18.00,16.50,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,t
+interest rate,cbr,2012-08-01,3,1,16.50,16.50,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,cbr,2012-09-01,3,1,13.00,13.00,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,cbr,2012-10-01,3,1,13.00,13.00,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,cbr,2012-11-01,3,1,11.00,11.00,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,cbr,2012-12-01,3,1,11.00,11.00,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,cbr,2013-07-01,3,1,8.50,8.50,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,cbr,2013-08-01,3,1,8.50,8.50,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,cbr,2013-09-01,3,1,8.50,8.50,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,cbr,2013-10-01,3,1,8.50,8.50,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,cbr,2013-11-01,3,1,8.50,8.50,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,cbr,2013-12-01,3,1,8.50,8.50,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,cbr,2014-01-01,4,1,8.50,8.50,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,cbr,2014-02-01,4,1,8.50,8.50,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,cbr,2014-03-01,4,1,8.50,8.50,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,cbr,2014-04-01,4,1,8.50,8.50,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-05-01,4,1,8.50,8.50,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-06-01,4,1,8.50,8.50,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-07-01,3,1,8.50,8.50,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-08-01,3,1,8.50,8.50,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-09-01,3,1,8.50,8.50,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,cbr,2014-10-01,3,1,8.50,8.50,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,cbr,2014-11-01,3,1,8.50,8.50,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,cbr,2014-12-01,3,1,8.50,8.50,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,cbr,2015-01-01,5,1,8.50,8.50,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,cbr,2015-02-01,5,1,8.50,8.50,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,cbr,2015-03-01,5,1,8.50,8.50,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,cbr,2015-04-01,6,1,8.50,8.50,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-05-01,6,1,10.00,10.00,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-06-01,6,1,10.00,10.00,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-07-01,5,1,11.50,11.50,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-08-01,5,1,11.50,11.50,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-09-01,5,1,11.50,11.50,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,cbr,2015-10-01,5,1,11.50,11.50,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,cbr,2015-11-01,5,1,11.50,11.50,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,cbr,2015-12-01,4,1,11.50,11.50,bulletin_2016_q1.pdf,bulletin_2016_q4.pdf,f
+interest rate,cbr,2016-01-01,7,1,11.50,11.50,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-02-01,7,1,11.50,11.50,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-03-01,7,1,11.50,11.50,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-04-01,6,1,11.50,11.50,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-05-01,6,2,11.50,10.50,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,cbr,2016-06-01,6,2,11.50,10.50,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,cbr,2016-07-01,5,1,10.5,10.50,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-08-01,5,2,10.5,10.00,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,cbr,2016-09-01,5,1,10.00,10.00,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-10-01,3,1,10.00,10.00,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-11-01,3,1,10.00,10.00,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2016-12-01,2,1,10.00,10.00,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,cbr,2017-01-01,3,1,10.00,10.00,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,cbr,2017-02-01,3,1,10.00,10.00,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,cbr,2017-03-01,3,1,10.00,10.00,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,cbr,2017-04-01,5,1,10.00,10.00,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-05-01,4,1,10.00,10.00,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-06-01,4,1,10.00,10.00,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-07-01,4,1,10.00,10.00,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-08-01,4,1,10.00,10.00,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-09-01,3,1,10.00,10.00,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,cbr,2017-10-01,7,1,10.00,10.00,bulletin_2017_q4.pdf,bulletin_2019_q2.pdf,f
+interest rate,cbr,2017-11-01,6,1,10.00,10.00,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,cbr,2017-12-01,6,1,10.00,10.00,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,cbr,2018-01-01,8,1,10.00,10.00,bulletin_2018_q1.pdf,bulletin_2019_q4.pdf,f
+interest rate,cbr,2018-02-01,8,1,10.00,10.00,bulletin_2018_q1.pdf,bulletin_2019_q4.pdf,f
+interest rate,cbr,2018-03-01,8,1,9.50,9.50,bulletin_2018_q1.pdf,bulletin_2019_q4.pdf,f
+interest rate,cbr,2018-04-01,9,2,9.50,8.00,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,t
+interest rate,cbr,2018-05-01,9,1,9.50,9.50,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,f
+interest rate,cbr,2018-06-01,9,1,9.50,9.50,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,f
+interest rate,cbr,2018-07-01,9,1,9,9.00,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,cbr,2018-08-01,9,1,9,9.00,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,cbr,2018-09-01,9,1,9,9.00,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,cbr,2018-10-01,9,1,9.00,9.00,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,f
+interest rate,cbr,2018-11-01,8,1,9.00,9.00,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,cbr,2018-12-01,8,1,9.00,9.00,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,cbr,2019-01-01,10,1,9.00,9.00,bulletin_2019_q1.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-02-01,10,1,9.00,9.00,bulletin_2019_q1.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-03-01,10,1,9.00,9.00,bulletin_2019_q1.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-04-01,9,1,9.00,9.00,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-05-01,9,1,9.00,9.00,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-06-01,8,1,9.00,9.00,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,cbr,2019-07-01,9,1,9.00,9.00,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,f
+interest rate,cbr,2019-08-01,9,1,9.00,9.00,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,f
+interest rate,cbr,2019-09-01,9,1,9.00,9.00,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,f
+interest rate,cbr,2019-10-01,9,1,9.00,9.00,bulletin_2019_q4.pdf,bulletin_2021_q4.pdf,f
+interest rate,cbr,2019-11-01,9,1,8.50,8.50,bulletin_2019_q4.pdf,bulletin_2021_q4.pdf,f
+interest rate,cbr,2019-12-01,8,1,8.50,8.50,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,f
+interest rate,cbr,2020-01-01,19,1,8.25,8.25,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-02-01,19,1,8.25,8.25,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-03-01,19,1,7.25,7.25,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-04-01,18,1,7.00,7.00,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-05-01,18,1,7.00,7.00,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-06-01,17,1,7.00,7.00,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-07-01,17,1,7.00,7.00,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-08-01,17,1,7.00,7.00,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-09-01,16,1,7.00,7.00,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-10-01,16,1,7.00,7.00,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-11-01,16,1,7.00,7.00,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2020-12-01,15,1,7.00,7.00,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-01-01,14,1,7.00,7.00,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-02-01,14,1,7.00,7.00,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-03-01,13,1,7.00,7.00,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-04-01,13,1,7.00,7.00,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-05-01,13,1,7.00,7.00,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-06-01,12,1,7.00,7.00,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-07-01,12,1,7.00,7.00,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-08-01,12,1,7.00,7.00,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-09-01,12,1,7.00,7.00,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-10-01,10,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-11-01,10,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2021-12-01,10,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,cbr,2022-01-01,12,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,cbr,2022-02-01,12,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,cbr,2022-03-01,12,1,7.00,7.00,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,cbr,2022-04-01,12,1,7.00,7.00,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,cbr,2022-05-01,12,1,7.00,7.00,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,cbr,2022-06-01,12,1,7.50,7.5,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,cbr,2022-07-01,12,1,7.50,7.50,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,cbr,2022-08-01,12,1,7.50,7.50,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,cbr,2022-09-01,12,1,8.25,8.25,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,cbr,2022-10-01,13,1,8.25,8.25,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,cbr,2022-11-01,13,1,8.75,8.75,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,cbr,2022-12-01,12,1,8.75,8.75,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,cbr,2023-01-01,13,1,8.75,8.75,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,cbr,2023-02-01,13,1,8.75,8.75,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,cbr,2023-03-01,13,1,9.5,9.50,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,cbr,2023-04-01,13,1,9.50,9.50,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,cbr,2023-05-01,13,1,9.50,9.50,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,cbr,2023-06-01,13,2,9.50,10.50,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,t
+interest rate,cbr,2023-07-01,13,1,10.50,10.50,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2023-08-01,13,1,10.50,10.50,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2023-09-01,11,1,10.50,10.50,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2023-10-01,12,1,10.50,10.50,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2023-11-01,11,1,10.50,10.50,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2023-12-01,11,1,12.50,12.50,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-01-01,11,1,12.50,12.50,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-02-01,11,1,13.00,13.00,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-03-01,11,1,13.00,13.00,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-04-01,10,1,13.00,13.00,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-05-01,10,1,13.00,13.00,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-06-01,10,1,13.00,13.00,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-07-01,9,1,13.00,13.00,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-08-01,9,1,12.75,12.75,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-09-01,9,1,12.00,12.00,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-10-01,8,1,12.00,12.00,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-11-01,8,1,12.00,12.00,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2024-12-01,8,1,11.25,11.25,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-01-01,7,1,11.25,11.25,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-02-01,7,1,10.75,10.75,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-03-01,7,1,10.75,10.75,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-04-01,6,1,10.00,10.00,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-05-01,6,1,10.00,10.00,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-06-01,6,1,9.75,9.75,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-07-01,5,1,9.75,9.75,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-08-01,5,1,9.50,9.50,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-09-01,5,1,9.50,9.50,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-10-01,4,1,9.25,9.25,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-11-01,4,1,9.25,9.25,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2025-12-01,4,1,9.00,9.00,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-01-01,3,1,9.00,9.00,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-02-01,3,1,8.75,8.75,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-03-01,3,1,8.75,8.75,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-04-01,2,1,8.75,8.75,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-05-01,2,1,8.75,8.75,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,cbr,2026-06-01,2,1,8.75,8.75,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2012-01-01,3,1,7.66,7.66,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,deposit,2012-02-01,3,1,8.01,8.01,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,deposit,2012-04-01,3,1,9.04,9.04,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,deposit,2012-05-01,3,1,8.42,8.42,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,deposit,2012-06-01,3,1,7.88,7.88,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,deposit,2012-07-01,3,1,8.25,8.25,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,deposit,2012-08-01,3,1,7.85,7.85,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,deposit,2012-09-01,2,2,6.8,7.40,bulletin_2012_q4.pdf,bulletin_2013_q3.pdf,t
+interest rate,deposit,2012-10-01,3,2,6.6919,6.69,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,deposit,2012-11-01,3,1,6.85,6.85,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,deposit,2012-12-01,3,1,7.4,7.4,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,deposit,2013-07-01,3,1,6.59,6.59,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,deposit,2013-08-01,3,1,6.36,6.36,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,deposit,2013-09-01,2,1,6.55,6.55,bulletin_2013_q4.pdf,bulletin_2014_q1.pdf,f
+interest rate,deposit,2013-10-01,3,1,6.43,6.43,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,deposit,2013-11-01,3,1,6.61,6.61,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,deposit,2014-01-01,4,1,6.55,6.55,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,deposit,2014-02-01,4,1,6.57,6.57,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,deposit,2014-03-01,4,1,6.61,6.61,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,deposit,2014-04-01,4,1,6.48,6.48,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-05-01,4,1,6.42,6.42,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-06-01,3,1,6.56,6.56,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-07-01,3,1,6.59,6.59,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-08-01,3,1,6.51,6.51,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-09-01,3,1,6.64,6.64,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,deposit,2014-10-01,3,1,6.64,6.64,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,deposit,2014-11-01,3,1,6.72,6.72,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,deposit,2014-12-01,2,1,6.81,6.81,bulletin_2015_q1.pdf,bulletin_2015_q2.pdf,f
+interest rate,deposit,2015-01-01,5,1,6.65,6.65,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,deposit,2015-02-01,5,1,6.68,6.68,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,deposit,2015-03-01,5,1,6.63,6.63,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,deposit,2015-04-01,6,1,1.9,1.9,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-05-01,6,1,6.55,6.55,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-06-01,5,1,6.64,6.64,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-07-01,5,1,6.31,6.31,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-08-01,5,1,6.91,6.91,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-09-01,4,1,7.28,7.28,bulletin_2015_q4.pdf,bulletin_2016_q3.pdf,f
+interest rate,deposit,2015-10-01,5,1,7.54,7.54,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,deposit,2015-11-01,5,2,7.56,7.39,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,deposit,2015-12-01,4,1,8.02,8.02,bulletin_2016_q1.pdf,bulletin_2016_q4.pdf,f
+interest rate,deposit,2016-01-01,7,3,7.54,9.54,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,deposit,2016-02-01,7,3,7.51,9.51,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,deposit,2016-03-01,6,1,7.17,7.17,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-04-01,6,2,6.92,6.92,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,deposit,2016-05-01,5,2,6.38,6.38,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,deposit,2016-06-01,5,1,6.78,6.78,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-07-01,5,1,6.64,6.64,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-08-01,4,1,6.42,6.42,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-09-01,4,1,6.94,6.94,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-10-01,3,1,7.82,7.82,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-11-01,3,1,7.65,7.65,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2016-12-01,2,1,7.33,7.33,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,deposit,2017-01-01,3,1,7.20,7.20,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,deposit,2017-02-01,3,1,7.65,7.65,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,deposit,2017-03-01,3,1,7.12,7.12,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,deposit,2017-04-01,5,1,6.97,6.97,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-05-01,4,1,7.07,7.07,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-06-01,4,1,7.15,7.15,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-07-01,3,1,7.43,7.43,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-08-01,3,1,7.67,7.67,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-09-01,2,1,7.66,7.66,bulletin_2018_q1.pdf,bulletin_2018_q2.pdf,f
+interest rate,deposit,2017-10-01,6,1,8.01,8.01,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,deposit,2017-11-01,6,1,8.07,8.07,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,deposit,2017-12-01,6,1,8.22,8.22,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,deposit,2018-01-01,7,1,8.26,8.26,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,deposit,2018-02-01,7,1,8.25,8.25,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,deposit,2018-03-01,7,1,8.16,8.16,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,deposit,2018-04-01,8,2,-18,8.17,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,t
+interest rate,deposit,2018-05-01,8,1,8.08,8.08,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,deposit,2018-06-01,8,1,8.04,8.04,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,deposit,2018-07-01,9,2,7.66,8.01,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,t
+interest rate,deposit,2018-08-01,9,2,7.53,7.78,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,t
+interest rate,deposit,2018-09-01,8,1,7.76,7.76,bulletin_2018_q4.pdf,bulletin_2020_q3.pdf,f
+interest rate,deposit,2018-10-01,9,2,7.57,7.63,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,t
+interest rate,deposit,2018-11-01,8,1,7.41,7.41,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,deposit,2018-12-01,8,1,7.41,7.41,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,deposit,2019-01-01,9,1,7.34,7.34,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-02-01,9,1,7.28,7.28,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-03-01,9,1,7.22,7.22,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-04-01,9,1,7.17,7.17,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-05-01,8,1,7.20,7.20,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-06-01,8,1,7.19,7.19,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,deposit,2019-07-01,8,1,6.97,6.97,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,deposit,2019-08-01,8,1,6.91,6.91,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,deposit,2019-09-01,8,1,6.98,6.98,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,deposit,2019-10-01,8,1,6.98,6.98,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,f
+interest rate,deposit,2019-11-01,8,2,6.56,6.96,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,deposit,2019-12-01,6,1,6.56,6.56,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,deposit,2020-01-01,18,1,7.07,7.07,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-02-01,18,1,7.06,7.06,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-03-01,18,1,7.07,7.07,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-04-01,18,1,7.01,7.01,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-05-01,17,1,6.96,6.96,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-06-01,17,1,6.86,6.86,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-07-01,17,2,6.87,6.78,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,t
+interest rate,deposit,2020-08-01,16,1,6.64,6.64,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-09-01,16,1,6.41,6.41,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-10-01,16,2,6.37,6.26,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,t
+interest rate,deposit,2020-11-01,16,1,6.31,6.31,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2020-12-01,15,1,6.30,6.30,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-01-01,14,1,6.31,6.31,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-02-01,14,1,6.46,6.46,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-03-01,13,1,6.46,6.46,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-04-01,13,1,6.30,6.30,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-05-01,12,1,6.30,6.30,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-06-01,12,1,6.37,6.37,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-07-01,12,1,6.34,6.34,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-08-01,11,1,6.30,6.30,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-09-01,11,1,6.34,6.34,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-10-01,11,1,6.39,6.39,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-11-01,10,1,6.43,6.43,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2021-12-01,10,1,6.50,6.50,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,deposit,2022-01-01,12,1,6.53,6.53,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,deposit,2022-02-01,12,1,6.61,6.61,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,deposit,2022-03-01,11,1,6.50,6.50,bulletin_2022_q2.pdf,bulletin_2025_q1.pdf,f
+interest rate,deposit,2022-04-01,12,1,6.58,6.58,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,deposit,2022-05-01,12,1,6.59,6.59,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,deposit,2022-06-01,11,1,6.62,6.62,bulletin_2022_q4.pdf,bulletin_2025_q2.pdf,f
+interest rate,deposit,2022-07-01,12,1,6.74,6.74,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,deposit,2022-08-01,12,1,6.93,6.93,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,deposit,2022-09-01,12,1,6.82,6.82,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,deposit,2022-10-01,13,1,7.01,7.01,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,deposit,2022-11-01,12,1,7.11,7.11,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,deposit,2022-12-01,12,1,7.17,7.17,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,deposit,2023-01-01,13,1,7.47,7.47,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,deposit,2023-02-01,13,1,7.54,7.54,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,deposit,2023-03-01,12,1,7.60,7.60,bulletin_2023_q2.pdf,bulletin_2026_q1.pdf,f
+interest rate,deposit,2023-04-01,13,1,7.69,7.69,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,deposit,2023-05-01,12,1,7.70,7.70,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,deposit,2023-06-01,12,1,7.82,7.82,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,deposit,2023-07-01,13,1,8.10,8.10,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2023-08-01,12,1,8.39,8.39,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2023-09-01,10,1,8.64,8.64,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2023-10-01,12,1,9.11,9.11,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2023-11-01,11,1,9.48,9.48,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2023-12-01,11,1,10.10,10.10,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-01-01,11,1,10.18,10.18,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-02-01,10,1,10.32,10.32,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-03-01,10,1,10.52,10.52,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-04-01,10,1,10.77,10.77,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-05-01,9,1,11.13,11.13,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-06-01,9,1,11.28,11.28,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-07-01,9,1,11.48,11.48,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-08-01,9,1,11.59,11.59,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-09-01,8,1,11.24,11.24,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-10-01,8,1,11.01,11.01,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-11-01,7,1,10.41,10.41,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2024-12-01,7,1,10.45,10.45,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-01-01,7,1,10.05,10.05,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-02-01,6,1,9.76,9.76,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-03-01,6,1,9.33,9.33,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-04-01,6,1,8.87,8.87,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-05-01,6,1,8.70,8.70,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-06-01,5,1,8.37,8.37,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-07-01,5,1,8.07,8.07,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-08-01,5,1,7.74,7.74,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-09-01,4,1,7.63,7.63,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-10-01,4,1,7.50,7.50,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-11-01,4,1,7.28,7.28,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2025-12-01,3,1,7.13,7.13,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2026-01-01,3,1,7.03,7.03,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2026-02-01,2,1,6.92,6.92,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2026-03-01,2,1,6.86,6.86,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,deposit,2026-04-01,2,1,6.88,6.88,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2012-01-01,3,1,19.54,19.54,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,lending,2012-02-01,3,1,20.28,20.28,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,lending,2012-04-01,3,1,20.22,20.22,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,lending,2012-05-01,3,1,20.12,20.12,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,lending,2012-06-01,3,1,20.30,20.30,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,lending,2012-07-01,3,1,20.15,20.15,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,lending,2012-08-01,3,1,20.13,20.13,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,lending,2012-09-01,2,2,18.15,19.73,bulletin_2012_q4.pdf,bulletin_2013_q3.pdf,t
+interest rate,lending,2012-10-01,3,2,18.6997,18.70,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,lending,2012-11-01,3,1,19.04,19.04,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,lending,2012-12-01,3,1,19.73,19.73,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,lending,2013-07-01,3,1,17.02,17.02,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,lending,2013-08-01,3,1,16.96,16.96,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,lending,2013-09-01,2,1,16.86,16.86,bulletin_2013_q4.pdf,bulletin_2014_q1.pdf,f
+interest rate,lending,2013-10-01,3,1,17.00,17.00,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,lending,2013-11-01,3,1,16.89,16.89,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,lending,2013-12-01,3,1,16.99,16.99,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,lending,2014-01-01,4,1,17.03,17.03,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,lending,2014-02-01,4,1,17.06,17.06,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,lending,2014-03-01,4,1,16.91,16.91,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,lending,2014-04-01,4,1,16.70,16.70,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-05-01,4,1,16.97,16.97,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-06-01,3,1,16.36,16.36,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-07-01,3,1,16.91,16.91,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-08-01,3,1,16.26,16.26,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-09-01,3,1,16.04,16.04,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,lending,2014-10-01,3,1,16,16,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,lending,2014-11-01,3,1,15.94,15.94,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,lending,2014-12-01,2,1,15.99,15.99,bulletin_2015_q1.pdf,bulletin_2015_q2.pdf,f
+interest rate,lending,2015-01-01,5,1,15.93,15.93,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,lending,2015-02-01,5,1,15.47,15.47,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,lending,2015-03-01,5,1,15.47,15.47,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,lending,2015-04-01,6,1,15.4,15.4,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-05-01,6,1,15.26,15.26,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-06-01,5,1,15.48,15.48,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-07-01,5,1,15.75,15.75,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-08-01,5,1,15.68,15.68,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-09-01,4,1,16.57,16.57,bulletin_2015_q4.pdf,bulletin_2016_q3.pdf,f
+interest rate,lending,2015-10-01,5,1,16.58,16.58,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,lending,2015-11-01,5,2,17.17,17.16,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,lending,2015-12-01,4,1,18.3,18.30,bulletin_2016_q1.pdf,bulletin_2016_q4.pdf,f
+interest rate,lending,2016-01-01,7,2,17.96,18.00,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,lending,2016-02-01,7,2,17.87,17.91,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,lending,2016-03-01,6,2,17.79,17.87,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,lending,2016-04-01,6,2,17.96,18.04,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,lending,2016-05-01,5,1,18.22,18.22,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-06-01,5,1,18.18,18.18,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-07-01,5,1,18.1,18.10,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-08-01,4,1,17.66,17.66,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-09-01,4,1,13.88,13.88,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-10-01,3,2,13.73,13.65,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,lending,2016-11-01,3,1,13.66,13.66,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2016-12-01,2,1,13.69,13.69,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,lending,2017-01-01,3,1,13.66,13.66,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,lending,2017-02-01,3,1,13.69,13.69,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,lending,2017-03-01,3,1,13.61,13.61,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,lending,2017-04-01,5,1,13.61,13.61,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-05-01,4,1,13.71,13.71,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-06-01,4,1,13.66,13.66,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-07-01,3,1,13.7,13.7,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-08-01,3,1,13.65,13.65,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-09-01,2,1,13.69,13.69,bulletin_2018_q1.pdf,bulletin_2018_q2.pdf,f
+interest rate,lending,2017-10-01,6,1,13.71,13.71,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,lending,2017-11-01,6,1,13.68,13.68,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,lending,2017-12-01,6,1,13.64,13.64,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,lending,2018-01-01,7,1,13.65,13.65,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,lending,2018-02-01,7,1,13.68,13.68,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,lending,2018-03-01,7,1,13.49,13.49,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,lending,2018-04-01,8,1,6.72,6.72,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,lending,2018-05-01,8,1,13.25,13.25,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,lending,2018-06-01,8,1,13.22,13.22,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,lending,2018-07-01,9,1,13.1,13.10,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,lending,2018-08-01,9,1,12.78,12.78,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,lending,2018-09-01,8,1,12.66,12.66,bulletin_2018_q4.pdf,bulletin_2020_q3.pdf,f
+interest rate,lending,2018-10-01,9,1,12.61,12.61,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,f
+interest rate,lending,2018-11-01,8,1,12.55,12.55,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,lending,2018-12-01,8,1,12.51,12.51,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,lending,2019-01-01,9,1,12.5,12.50,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,lending,2019-02-01,9,1,12.47,12.47,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,lending,2019-03-01,9,1,12.51,12.51,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,lending,2019-04-01,9,2,12.51,12.50,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,t
+interest rate,lending,2019-05-01,8,1,12.47,12.47,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,lending,2019-06-01,7,1,12.47,12.47,bulletin_2019_q4.pdf,bulletin_2021_q2.pdf,f
+interest rate,lending,2019-07-01,8,1,12.39,12.39,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,lending,2019-08-01,8,1,12.46,12.46,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,lending,2019-09-01,8,1,12.47,12.47,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,lending,2019-10-01,8,2,12.47,12.43,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,lending,2019-11-01,8,1,12.38,12.38,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,f
+interest rate,lending,2019-12-01,6,1,12.24,12.24,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,lending,2020-01-01,18,1,12.29,12.29,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-02-01,18,1,12.19,12.19,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-03-01,18,1,12.09,12.09,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-04-01,18,1,11.92,11.92,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-05-01,17,1,11.95,11.95,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-06-01,17,1,11.89,11.89,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-07-01,17,1,11.94,11.94,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-08-01,16,1,11.94,11.94,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-09-01,16,1,11.75,11.75,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-10-01,16,2,11.92,11.98,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,t
+interest rate,lending,2020-11-01,16,1,11.99,11.99,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2020-12-01,15,1,12.02,12.02,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-01-01,14,1,12.00,12.00,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-02-01,14,1,12.02,12.02,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-03-01,13,1,12.05,12.05,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-04-01,13,1,12.08,12.08,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-05-01,12,1,12.06,12.06,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-06-01,12,1,12.02,12.02,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-07-01,12,1,12.09,12.09,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-08-01,11,1,12.12,12.12,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-09-01,11,1,12.10,12.10,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-10-01,11,1,12.12,12.12,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-11-01,10,1,12.15,12.15,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2021-12-01,10,1,12.16,12.16,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,lending,2022-01-01,12,1,12.12,12.12,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,lending,2022-02-01,12,1,12.17,12.17,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,lending,2022-03-01,11,1,12.15,12.15,bulletin_2022_q2.pdf,bulletin_2025_q1.pdf,f
+interest rate,lending,2022-04-01,12,1,12.20,12.20,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,lending,2022-05-01,12,1,12.22,12.22,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,lending,2022-06-01,11,1,12.27,12.27,bulletin_2022_q4.pdf,bulletin_2025_q2.pdf,f
+interest rate,lending,2022-07-01,12,1,12.35,12.35,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,lending,2022-08-01,12,1,12.43,12.43,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,lending,2022-09-01,12,1,12.41,12.41,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,lending,2022-10-01,13,1,12.39,12.39,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,lending,2022-11-01,12,1,12.64,12.64,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,lending,2022-12-01,12,1,12.67,12.67,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,lending,2023-01-01,13,1,12.77,12.77,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,lending,2023-02-01,13,1,13.06,13.06,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,lending,2023-03-01,12,1,13.09,13.09,bulletin_2023_q2.pdf,bulletin_2026_q1.pdf,f
+interest rate,lending,2023-04-01,13,1,13.10,13.10,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,lending,2023-05-01,12,1,13.21,13.21,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,lending,2023-06-01,12,1,13.31,13.31,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,lending,2023-07-01,13,1,13.50,13.50,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2023-08-01,12,1,13.83,13.83,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2023-09-01,10,1,13.98,13.98,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2023-10-01,12,1,14.16,14.16,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2023-11-01,11,1,14.43,14.43,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2023-12-01,11,1,14.63,14.63,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-01-01,11,1,15.20,15.20,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-02-01,10,1,15.88,15.88,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-03-01,10,1,16.28,16.28,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-04-01,10,1,16.45,16.45,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-05-01,9,1,16.60,16.60,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-06-01,9,1,16.84,16.84,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-07-01,9,1,16.85,16.85,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-08-01,9,1,16.84,16.84,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-09-01,8,1,16.91,16.91,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-10-01,8,1,17.15,17.15,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-11-01,7,1,17.22,17.22,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2024-12-01,7,1,16.89,16.89,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-01-01,7,1,16.64,16.64,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-02-01,6,1,16.41,16.41,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-03-01,6,1,15.77,15.77,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-04-01,6,1,15.65,15.65,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-05-01,6,1,15.44,15.44,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-06-01,5,1,15.28,15.28,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-07-01,5,1,15.24,15.24,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-08-01,5,1,15.17,15.17,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-09-01,4,1,15.07,15.07,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-10-01,4,1,15.00,15.00,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-11-01,4,1,14.88,14.88,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2025-12-01,3,1,14.82,14.82,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2026-01-01,3,1,14.81,14.81,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2026-02-01,2,1,14.78,14.78,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2026-03-01,2,1,14.17,14.17,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,lending,2026-04-01,2,1,14.69,14.69,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2012-01-01,3,1,20.38,20.38,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,overdraft,2012-02-01,3,1,20.53,20.53,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,overdraft,2012-04-01,3,1,20.27,20.27,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,overdraft,2012-05-01,3,1,20.41,20.41,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,overdraft,2012-06-01,3,1,20.36,20.36,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,overdraft,2012-07-01,3,1,19.96,19.96,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,overdraft,2012-08-01,3,1,20.31,20.31,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,overdraft,2012-09-01,2,2,17.79,19.80,bulletin_2012_q4.pdf,bulletin_2013_q3.pdf,t
+interest rate,overdraft,2012-10-01,3,2,18.8047,18.80,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,overdraft,2012-11-01,3,1,19.13,19.13,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,overdraft,2012-12-01,3,1,19.81,19.81,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,overdraft,2013-07-01,3,1,17.00,17.00,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,overdraft,2013-08-01,3,1,16.89,16.89,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,overdraft,2013-09-01,2,1,16.42,16.42,bulletin_2013_q4.pdf,bulletin_2014_q1.pdf,f
+interest rate,overdraft,2013-10-01,3,1,16.96,16.96,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,overdraft,2013-11-01,3,1,16.50,16.50,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,overdraft,2013-12-01,3,1,16.51,16.51,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,overdraft,2014-01-01,4,1,16.82,16.82,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,overdraft,2014-02-01,4,1,16.88,16.88,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,overdraft,2014-03-01,4,1,16.44,16.44,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,overdraft,2014-04-01,4,1,16.44,16.44,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-05-01,4,1,17.85,17.85,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-06-01,3,1,15.88,15.88,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-07-01,3,1,17.12,17.12,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-08-01,3,1,16.19,16.19,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-09-01,2,1,15.29,15.29,bulletin_2014_q4.pdf,bulletin_2015_q1.pdf,f
+interest rate,overdraft,2014-10-01,3,1,15.77,15.77,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,overdraft,2014-11-01,3,1,15.66,15.66,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,overdraft,2014-12-01,2,1,15.87,15.87,bulletin_2015_q1.pdf,bulletin_2015_q2.pdf,f
+interest rate,overdraft,2015-01-01,5,1,15.95,15.95,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,overdraft,2015-02-01,5,1,15.67,15.67,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,overdraft,2015-03-01,4,1,15.68,15.68,bulletin_2015_q2.pdf,bulletin_2016_q1.pdf,f
+interest rate,overdraft,2015-04-01,6,1,15.52,15.52,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-05-01,6,1,15.1,15.1,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-06-01,5,1,15.65,15.65,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-07-01,5,1,16.05,16.05,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-08-01,5,1,15.98,15.98,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-09-01,4,1,16.65,16.65,bulletin_2015_q4.pdf,bulletin_2016_q3.pdf,f
+interest rate,overdraft,2015-10-01,5,1,16.81,16.81,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,overdraft,2015-11-01,5,2,17.59,17.44,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,overdraft,2015-12-01,4,2,16.48,18.48,bulletin_2016_q1.pdf,bulletin_2016_q4.pdf,t
+interest rate,overdraft,2016-01-01,7,3,17.96,18.25,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-02-01,7,3,17.86,18.06,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-03-01,6,2,18.06,18.06,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-04-01,6,1,18.08,18.08,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2016-05-01,5,2,18.25,18.25,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-06-01,5,2,18.04,18.04,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-07-01,5,1,17.84,17.84,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2016-08-01,4,1,17.96,17.96,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2016-09-01,4,1,13.78,13.78,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2016-10-01,3,2,13.48,13.46,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,overdraft,2016-11-01,3,1,13.49,13.49,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2016-12-01,2,1,13.49,13.49,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,overdraft,2017-01-01,3,1,13.30,13.30,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,overdraft,2017-02-01,3,1,13.32,13.32,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,overdraft,2017-03-01,3,1,13.29,13.29,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,overdraft,2017-04-01,5,1,13.30,13.30,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-05-01,4,1,13.44,13.44,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-06-01,4,1,13.38,13.38,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-07-01,3,1,13.65,13.65,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-08-01,3,1,13.66,13.66,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-09-01,2,1,13.65,13.65,bulletin_2018_q1.pdf,bulletin_2018_q2.pdf,f
+interest rate,overdraft,2017-10-01,6,1,13.68,13.68,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,overdraft,2017-11-01,6,1,13.60,13.60,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,overdraft,2017-12-01,6,1,13.54,13.54,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,overdraft,2018-01-01,7,1,13.61,13.61,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,overdraft,2018-02-01,7,1,13.75,13.75,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,overdraft,2018-03-01,7,1,13.4,13.4,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,overdraft,2018-04-01,8,1,13.24,13.24,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,overdraft,2018-05-01,7,1,13.30,13.30,bulletin_2018_q4.pdf,bulletin_2020_q2.pdf,f
+interest rate,overdraft,2018-06-01,7,1,13.23,13.23,bulletin_2018_q4.pdf,bulletin_2020_q2.pdf,f
+interest rate,overdraft,2018-07-01,9,1,13.16,13.16,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,overdraft,2018-08-01,9,1,12.9,12.90,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,overdraft,2018-09-01,8,1,12.52,12.52,bulletin_2018_q4.pdf,bulletin_2020_q3.pdf,f
+interest rate,overdraft,2018-10-01,9,1,12.42,12.42,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,f
+interest rate,overdraft,2018-11-01,8,1,12.11,12.11,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,overdraft,2018-12-01,8,1,12.17,12.17,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,overdraft,2019-01-01,9,1,12.15,12.15,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,overdraft,2019-02-01,9,1,12.13,12.13,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,overdraft,2019-03-01,9,1,12.13,12.13,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,overdraft,2019-04-01,9,2,12.16,12.15,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,t
+interest rate,overdraft,2019-05-01,8,1,12.13,12.13,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,overdraft,2019-06-01,7,1,12.12,12.12,bulletin_2019_q4.pdf,bulletin_2021_q2.pdf,f
+interest rate,overdraft,2019-07-01,8,1,11.89,11.89,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,overdraft,2019-08-01,8,1,11.97,11.97,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,overdraft,2019-09-01,8,1,11.99,11.99,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,overdraft,2019-10-01,6,1,11.88,11.88,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,overdraft,2019-11-01,6,1,11.63,11.63,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,overdraft,2019-12-01,6,1,11.67,11.67,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,overdraft,2020-01-01,18,1,11.97,11.97,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-02-01,18,1,11.82,11.82,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-03-01,18,1,11.79,11.79,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-04-01,18,1,11.55,11.55,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-05-01,17,1,11.61,11.61,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-06-01,17,1,11.24,11.24,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-07-01,17,1,11.18,11.18,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-08-01,16,1,11.181,11.181,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-09-01,16,1,1.15,1.15,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-10-01,16,1,11.44,11.44,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-11-01,16,1,11.39,11.39,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2020-12-01,15,1,11.51,11.51,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-01-01,14,1,11.43,11.43,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-02-01,14,1,11.52,11.52,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-03-01,13,1,11.61,11.61,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-04-01,13,1,11.66,11.66,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-05-01,12,1,11.57,11.57,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-06-01,12,1,11.18,11.18,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-07-01,12,1,11.44,11.44,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-08-01,11,1,11.38,11.38,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-09-01,11,1,11.34,11.34,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-10-01,11,1,11.33,11.33,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-11-01,10,1,11.41,11.41,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2021-12-01,10,1,11.45,11.45,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,overdraft,2022-01-01,12,1,11.57,11.57,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,overdraft,2022-02-01,12,1,11.63,11.63,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,overdraft,2022-03-01,11,1,11.50,11.50,bulletin_2022_q2.pdf,bulletin_2025_q1.pdf,f
+interest rate,overdraft,2022-04-01,12,1,11.69,11.69,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,overdraft,2022-05-01,12,1,11.76,11.76,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,overdraft,2022-06-01,11,1,11.86,11.86,bulletin_2022_q4.pdf,bulletin_2025_q2.pdf,f
+interest rate,overdraft,2022-07-01,12,1,12.02,12.02,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,overdraft,2022-08-01,12,1,12.10,12.10,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,overdraft,2022-09-01,12,1,11.99,11.99,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,overdraft,2022-10-01,13,1,11.96,11.96,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,overdraft,2022-11-01,12,1,12.16,12.16,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,overdraft,2022-12-01,12,1,12.22,12.22,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,overdraft,2023-01-01,13,1,12.34,12.34,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,overdraft,2023-02-01,13,1,12.62,12.62,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,overdraft,2023-03-01,12,1,12.69,12.69,bulletin_2023_q2.pdf,bulletin_2026_q1.pdf,f
+interest rate,overdraft,2023-04-01,13,1,12.71,12.71,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,overdraft,2023-05-01,12,1,12.64,12.64,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,overdraft,2023-06-01,12,1,12.83,12.83,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,overdraft,2023-07-01,13,1,12.84,12.84,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2023-08-01,12,1,13.24,13.24,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2023-09-01,10,1,13.62,13.62,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2023-10-01,12,1,14.09,14.09,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2023-11-01,11,1,14.29,14.29,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2023-12-01,11,1,14.65,14.65,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-01-01,11,1,15.11,15.11,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-02-01,10,1,15.55,15.55,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-03-01,10,1,15.97,15.97,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-04-01,10,1,16.37,16.37,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-05-01,9,1,16.52,16.52,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-06-01,9,1,16.43,16.43,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-07-01,9,1,16.78,16.78,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-08-01,9,1,16.39,16.39,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-09-01,8,1,16.83,16.83,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-10-01,8,1,16.60,16.60,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-11-01,7,1,16.53,16.53,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2024-12-01,7,1,15.75,15.75,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-01-01,7,1,15.38,15.38,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-02-01,6,1,15.10,15.10,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-03-01,6,1,14.33,14.33,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-04-01,6,1,14.08,14.08,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-05-01,6,1,13.73,13.73,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-06-01,5,1,13.49,13.49,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-07-01,5,1,13.61,13.61,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-08-01,4,1,13.89,13.89,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-09-01,4,1,13.72,13.72,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-10-01,4,1,13.23,13.23,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-11-01,4,1,13.36,13.36,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2025-12-01,3,1,13.38,13.38,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2026-01-01,3,1,13.56,13.56,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2026-02-01,2,1,13.31,13.31,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2026-03-01,2,1,13.04,13.04,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,overdraft,2026-04-01,2,1,13.29,13.29,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2012-01-01,3,1,1.62,1.62,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,savings,2012-02-01,3,1,1.69,1.69,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,savings,2012-04-01,3,1,1.58,1.58,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,savings,2012-05-01,3,1,1.59,1.59,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,savings,2012-06-01,3,1,1.46,1.46,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,f
+interest rate,savings,2012-07-01,3,1,1.66,1.66,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,savings,2012-08-01,3,1,1.58,1.58,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,f
+interest rate,savings,2012-09-01,2,2,1.6,1.55,bulletin_2012_q4.pdf,bulletin_2013_q3.pdf,t
+interest rate,savings,2012-10-01,3,2,1.5697,1.57,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,savings,2012-11-01,3,1,1.6,1.60,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,savings,2012-12-01,3,1,1.55,1.55,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,savings,2013-07-01,3,1,1.64,1.64,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,savings,2013-08-01,3,1,1.67,1.67,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,savings,2013-09-01,2,1,1.64,1.64,bulletin_2013_q4.pdf,bulletin_2014_q1.pdf,f
+interest rate,savings,2013-10-01,3,1,1.63,1.63,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,savings,2013-11-01,3,1,1.58,1.58,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,savings,2013-12-01,3,1,1.58,1.58,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,savings,2014-01-01,4,1,1.56,1.56,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,savings,2014-02-01,4,1,1.49,1.49,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,savings,2014-03-01,4,1,1.56,1.56,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,savings,2014-04-01,4,1,1.53,1.53,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-05-01,4,1,1.54,1.54,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-06-01,3,1,1.50,1.50,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-07-01,3,1,1.33,1.33,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-08-01,3,1,1.50,1.50,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-09-01,3,1,1.51,1.51,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,savings,2014-10-01,3,1,1.55,1.55,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,savings,2014-11-01,3,1,1.52,1.52,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,savings,2014-12-01,2,1,1.85,1.85,bulletin_2015_q1.pdf,bulletin_2015_q2.pdf,f
+interest rate,savings,2015-01-01,5,1,1.58,1.58,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,savings,2015-02-01,5,1,1.53,1.53,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,savings,2015-03-01,5,1,1.53,1.53,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,savings,2015-04-01,6,1,1.90,1.90,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-05-01,6,1,1.48,1.48,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-06-01,5,1,1.85,1.85,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-07-01,5,1,1.37,1.37,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-08-01,5,1,1.5,1.5,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-09-01,4,1,1.71,1.71,bulletin_2015_q4.pdf,bulletin_2016_q3.pdf,f
+interest rate,savings,2015-10-01,5,1,1.68,1.68,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,savings,2015-11-01,5,2,1.41,1.32,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,savings,2015-12-01,4,1,1.56,1.56,bulletin_2016_q1.pdf,bulletin_2016_q4.pdf,f
+interest rate,savings,2016-01-01,7,1,1.56,1.56,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-02-01,7,2,1.37,1.37,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,savings,2016-03-01,6,2,1.32,1.32,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,savings,2016-04-01,6,3,1.40,1.38,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,savings,2016-05-01,5,2,1.69,1.69,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,savings,2016-06-01,5,1,1.6,1.60,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-07-01,5,1,1.67,1.67,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-08-01,4,1,1.68,1.68,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-09-01,4,1,3.78,3.78,bulletin_2016_q4.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-10-01,3,1,6.08,6.08,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-11-01,3,1,6.52,6.52,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2016-12-01,2,1,6.37,6.37,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,savings,2017-01-01,3,1,6.09,6.09,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,savings,2017-02-01,3,1,6.81,6.81,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,savings,2017-03-01,3,1,5.89,5.89,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,savings,2017-04-01,5,1,5.67,5.67,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-05-01,4,1,5.85,5.85,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-06-01,4,1,5.63,5.63,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-07-01,3,1,6.4,6.40,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-08-01,3,1,5.94,5.94,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-09-01,2,1,6.43,6.43,bulletin_2018_q1.pdf,bulletin_2018_q2.pdf,f
+interest rate,savings,2017-10-01,6,1,6.92,6.92,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,savings,2017-11-01,6,1,6.93,6.93,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,savings,2017-12-01,6,1,6.91,6.91,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,savings,2018-01-01,7,1,6.97,6.97,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,savings,2018-02-01,7,1,7.01,7.01,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,savings,2018-03-01,7,1,6.85,6.85,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,savings,2018-04-01,8,1,8.17,8.17,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,savings,2018-05-01,8,1,6.64,6.64,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,savings,2018-06-01,8,1,6.60,6.60,bulletin_2018_q3.pdf,bulletin_2020_q2.pdf,f
+interest rate,savings,2018-07-01,9,1,6.53,6.53,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,savings,2018-08-01,9,1,6.52,6.52,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,f
+interest rate,savings,2018-09-01,8,1,6.33,6.33,bulletin_2018_q4.pdf,bulletin_2020_q3.pdf,f
+interest rate,savings,2018-10-01,9,1,5.7,5.70,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,f
+interest rate,savings,2018-11-01,8,1,5.38,5.38,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,savings,2018-12-01,8,1,5.13,5.13,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,savings,2019-01-01,9,1,5.14,5.14,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,savings,2019-02-01,9,1,5.16,5.16,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,savings,2019-03-01,9,1,5.05,5.05,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,savings,2019-04-01,9,1,4.75,4.75,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,savings,2019-05-01,8,1,4.71,4.71,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,f
+interest rate,savings,2019-06-01,8,2,4.76,4.77,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,t
+interest rate,savings,2019-07-01,8,1,4.77,4.77,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,savings,2019-08-01,8,1,4.54,4.54,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,savings,2019-09-01,8,1,4.58,4.58,bulletin_2019_q4.pdf,bulletin_2021_q3.pdf,f
+interest rate,savings,2019-10-01,8,2,4.58,4.44,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,savings,2019-11-01,8,1,4.47,4.47,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,f
+interest rate,savings,2019-12-01,6,1,4.02,4.02,bulletin_2020_q3.pdf,bulletin_2021_q4.pdf,f
+interest rate,savings,2020-01-01,18,1,4.25,4.25,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-02-01,18,1,4.2,4.2,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-03-01,18,1,4.15,4.15,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-04-01,18,1,4.21,4.21,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-05-01,17,1,4.18,4.18,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-06-01,17,1,4.15,4.15,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-07-01,17,1,4.11,4.11,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-08-01,16,1,4.11,4.11,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-09-01,16,1,3.78,3.78,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-10-01,16,2,3.49,3.38,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,t
+interest rate,savings,2020-11-01,16,1,3.42,3.42,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2020-12-01,15,1,2.70,2.70,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-01-01,14,1,2.73,2.73,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-02-01,14,1,3.35,3.35,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-03-01,13,1,3.48,3.48,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-04-01,13,1,2.66,2.66,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-05-01,12,1,2.55,2.55,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-06-01,12,1,2.55,2.55,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-07-01,12,1,2.51,2.51,bulletin_2021_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-08-01,11,1,2.64,2.64,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-09-01,11,1,2.57,2.57,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-10-01,11,1,2.58,2.58,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-11-01,10,1,2.60,2.60,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2021-12-01,10,1,2.55,2.55,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,savings,2022-01-01,12,1,2.55,2.55,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,savings,2022-02-01,12,1,2.56,2.56,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,savings,2022-03-01,11,1,2.48,2.48,bulletin_2022_q2.pdf,bulletin_2025_q1.pdf,f
+interest rate,savings,2022-04-01,12,1,2.56,2.56,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,savings,2022-05-01,12,1,2.52,2.52,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,savings,2022-06-01,11,1,2.5,2.5,bulletin_2022_q4.pdf,bulletin_2025_q2.pdf,f
+interest rate,savings,2022-07-01,12,1,2.94,2.94,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,savings,2022-08-01,12,1,3.47,3.47,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,savings,2022-09-01,12,1,3.44,3.44,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,savings,2022-10-01,13,1,3.46,3.46,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,savings,2022-11-01,12,1,3.5,3.50,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,savings,2022-12-01,12,1,3.56,3.56,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,savings,2023-01-01,13,1,3.6,3.60,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,savings,2023-02-01,13,1,3.58,3.58,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,savings,2023-03-01,12,1,3.55,3.55,bulletin_2023_q2.pdf,bulletin_2026_q1.pdf,f
+interest rate,savings,2023-04-01,13,1,3.59,3.59,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,savings,2023-05-01,12,1,3.55,3.55,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,savings,2023-06-01,12,1,3.48,3.48,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,savings,2023-07-01,13,1,3.97,3.97,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2023-08-01,12,1,4.05,4.05,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2023-09-01,10,1,4.00,4.00,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2023-10-01,12,1,3.98,3.98,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2023-11-01,11,1,4.01,4.01,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2023-12-01,11,1,4.24,4.24,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-01-01,11,1,3.69,3.69,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-02-01,10,1,3.33,3.33,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-03-01,10,1,3.90,3.90,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-04-01,10,1,4.14,4.14,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-05-01,9,1,4.45,4.45,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-06-01,9,1,4.56,4.56,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-07-01,9,1,5.11,5.11,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-08-01,9,1,4.62,4.62,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-09-01,8,1,3.57,3.57,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-10-01,8,1,4.48,4.48,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-11-01,7,1,3.54,3.54,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2024-12-01,7,1,4.25,4.25,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-01-01,7,1,4.08,4.08,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-02-01,6,1,4.02,4.02,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-03-01,6,1,3.09,3.09,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-04-01,6,1,3.66,3.66,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-05-01,6,1,3.31,3.31,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-06-01,5,1,3.76,3.76,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-07-01,5,1,3.76,3.76,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-08-01,5,1,3.61,3.61,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-09-01,4,1,3.77,3.77,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-10-01,4,1,3.76,3.76,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-11-01,4,1,3.67,3.67,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2025-12-01,3,1,3.22,3.22,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2026-01-01,3,1,3.18,3.18,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2026-02-01,2,1,3.17,3.17,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2026-03-01,2,1,3.22,3.22,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,savings,2026-04-01,2,1,3.31,3.31,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2012-01-01,3,1,20.56,20.56,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,tbill_91,2012-02-01,3,1,19.70,19.70,bulletin_2012_q3.pdf,bulletin_2013_q1.pdf,f
+interest rate,tbill_91,2012-04-01,3,2,17.80,16.01,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,t
+interest rate,tbill_91,2012-05-01,3,2,16.01,11.18,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,t
+interest rate,tbill_91,2012-06-01,3,2,11.18,10.09,bulletin_2012_q3.pdf,bulletin_2013_q2.pdf,t
+interest rate,tbill_91,2012-07-01,3,2,10.09,11.95,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,t
+interest rate,tbill_91,2012-08-01,3,2,11.95,10.93,bulletin_2012_q3.pdf,bulletin_2013_q3.pdf,t
+interest rate,tbill_91,2012-09-01,2,1,7.77,7.77,bulletin_2012_q4.pdf,bulletin_2013_q3.pdf,f
+interest rate,tbill_91,2012-10-01,3,1,8.97,8.97,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,tbill_91,2012-11-01,3,1,9.80,9.80,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,tbill_91,2012-12-01,3,1,8.25,8.25,bulletin_2012_q4.pdf,bulletin_2013_q4.pdf,f
+interest rate,tbill_91,2013-07-01,3,1,5.92,5.92,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,tbill_91,2013-08-01,3,1,10.03,10.03,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,tbill_91,2013-09-01,3,1,9.58,9.58,bulletin_2013_q3.pdf,bulletin_2014_q1.pdf,f
+interest rate,tbill_91,2013-10-01,3,1,9.72,9.72,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,tbill_91,2013-11-01,3,1,9.95,9.95,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,tbill_91,2013-12-01,3,1,9.53,9.53,bulletin_2013_q4.pdf,bulletin_2014_q2.pdf,f
+interest rate,tbill_91,2014-01-01,4,1,9.26,9.26,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,tbill_91,2014-02-01,4,1,9.16,9.16,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,tbill_91,2014-03-01,4,1,8.98,8.98,bulletin_2014_q1.pdf,bulletin_2014_q4.pdf,f
+interest rate,tbill_91,2014-04-01,4,1,8.80,8.80,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-05-01,4,1,8.82,8.82,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-06-01,4,1,9.81,9.81,bulletin_2014_q2.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-07-01,3,1,9.78,9.78,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-08-01,3,1,8.29,8.29,bulletin_2014_q3.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-09-01,2,1,8.38,8.38,bulletin_2014_q4.pdf,bulletin_2015_q1.pdf,f
+interest rate,tbill_91,2014-10-01,3,1,8.67,8.67,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,tbill_91,2014-11-01,3,1,8.63,8.63,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,f
+interest rate,tbill_91,2014-12-01,3,2,8.52,8.50,bulletin_2014_q4.pdf,bulletin_2015_q2.pdf,t
+interest rate,tbill_91,2015-01-01,5,1,8.59,8.59,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,tbill_91,2015-02-01,5,1,8.59,8.59,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,f
+interest rate,tbill_91,2015-03-01,5,2,8.45,8.49,bulletin_2015_q1.pdf,bulletin_2016_q1.pdf,t
+interest rate,tbill_91,2015-04-01,6,1,8.42,8.42,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,f
+interest rate,tbill_91,2015-05-01,6,2,8.16,8.26,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,t
+interest rate,tbill_91,2015-06-01,6,2,8.27,8.26,bulletin_2015_q2.pdf,bulletin_2016_q3.pdf,t
+interest rate,tbill_91,2015-07-01,5,1,10.57,10.57,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,tbill_91,2015-08-01,5,1,11.54,11.54,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,f
+interest rate,tbill_91,2015-09-01,5,2,13.86,14.61,bulletin_2015_q3.pdf,bulletin_2016_q3.pdf,t
+interest rate,tbill_91,2015-10-01,5,1,21.65,21.65,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,f
+interest rate,tbill_91,2015-11-01,5,2,9.21,12.34,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,tbill_91,2015-12-01,5,2,10.85,9.81,bulletin_2015_q4.pdf,bulletin_2016_q4.pdf,t
+interest rate,tbill_91,2016-01-01,7,2,11.46,11.36,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-02-01,7,2,13.19,10.63,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-03-01,7,2,8.67,8.72,bulletin_2016_q1.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-04-01,6,1,8.92,8.92,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,tbill_91,2016-05-01,6,2,7.77,8.15,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-06-01,6,2,7.05,7.25,bulletin_2016_q2.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-07-01,5,1,6.16,6.16,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,f
+interest rate,tbill_91,2016-08-01,5,2,8.68,8.48,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-09-01,5,2,7.83,8.06,bulletin_2016_q3.pdf,bulletin_2017_q3.pdf,t
+interest rate,tbill_91,2016-10-01,3,1,7.76,7.76,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,tbill_91,2016-11-01,3,1,8.22,8.22,bulletin_2017_q1.pdf,bulletin_2017_q3.pdf,f
+interest rate,tbill_91,2016-12-01,2,1,8.44,8.44,bulletin_2017_q2.pdf,bulletin_2017_q3.pdf,f
+interest rate,tbill_91,2017-01-01,3,1,8.58,8.58,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,tbill_91,2017-02-01,3,1,8.64,8.64,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,tbill_91,2017-03-01,3,1,8.69,8.69,bulletin_2017_q2.pdf,bulletin_2017_q4.pdf,f
+interest rate,tbill_91,2017-04-01,5,1,8.77,8.77,bulletin_2017_q2.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-05-01,4,1,8.73,8.73,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-06-01,4,1,8.42,8.42,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-07-01,4,1,8.22,8.22,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-08-01,4,1,8.17,8.17,bulletin_2017_q3.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-09-01,3,1,8.13,8.13,bulletin_2017_q4.pdf,bulletin_2018_q2.pdf,f
+interest rate,tbill_91,2017-10-01,7,1,8.09,8.09,bulletin_2017_q4.pdf,bulletin_2019_q2.pdf,f
+interest rate,tbill_91,2017-11-01,6,1,8.01,8.01,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,tbill_91,2017-12-01,6,1,8.01,8.01,bulletin_2018_q1.pdf,bulletin_2019_q2.pdf,f
+interest rate,tbill_91,2018-01-01,7,1,8.04,8.04,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,tbill_91,2018-02-01,7,1,8.03,8.03,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,tbill_91,2018-03-01,7,1,8.02,8.02,bulletin_2018_q2.pdf,bulletin_2019_q4.pdf,f
+interest rate,tbill_91,2018-04-01,9,2,8.00,13.29,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,t
+interest rate,tbill_91,2018-05-01,9,1,7.96,7.96,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,f
+interest rate,tbill_91,2018-06-01,9,1,7.87,7.87,bulletin_2018_q2.pdf,bulletin_2020_q2.pdf,f
+interest rate,tbill_91,2018-07-01,9,2,7.51,7.69,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,t
+interest rate,tbill_91,2018-08-01,9,2,7.49,7.64,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,t
+interest rate,tbill_91,2018-09-01,9,2,7.39,7.64,bulletin_2018_q3.pdf,bulletin_2020_q3.pdf,t
+interest rate,tbill_91,2018-10-01,9,2,7.34,7.56,bulletin_2018_q4.pdf,bulletin_2020_q4.pdf,t
+interest rate,tbill_91,2018-11-01,8,1,7.36,7.36,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,tbill_91,2018-12-01,8,1,7.34,7.34,bulletin_2019_q1.pdf,bulletin_2020_q4.pdf,f
+interest rate,tbill_91,2019-01-01,10,1,7.19,7.19,bulletin_2019_q1.pdf,bulletin_2021_q2.pdf,f
+interest rate,tbill_91,2019-02-01,10,1,7.02,7.02,bulletin_2019_q1.pdf,bulletin_2021_q2.pdf,f
+interest rate,tbill_91,2019-03-01,9,1,7.08,7.08,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,tbill_91,2019-04-01,9,1,7.41,7.41,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,tbill_91,2019-05-01,9,1,7.17,7.17,bulletin_2019_q2.pdf,bulletin_2021_q2.pdf,f
+interest rate,tbill_91,2019-06-01,5,2,6.74,6.90,bulletin_2019_q3.pdf,bulletin_2021_q2.pdf,t
+interest rate,tbill_91,2019-07-01,9,2,7.27,6.62,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,t
+interest rate,tbill_91,2019-08-01,9,2,6.39,6.65,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,t
+interest rate,tbill_91,2019-09-01,9,2,6.31,6.56,bulletin_2019_q3.pdf,bulletin_2021_q3.pdf,t
+interest rate,tbill_91,2019-10-01,8,2,6.42,6.60,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,tbill_91,2019-11-01,8,2,7.13,6.65,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,tbill_91,2019-12-01,8,2,7.20,7.17,bulletin_2020_q1.pdf,bulletin_2021_q4.pdf,t
+interest rate,tbill_91,2020-01-01,19,2,7.28,7.23,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,t
+interest rate,tbill_91,2020-02-01,19,2,7.32,7.31,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,t
+interest rate,tbill_91,2020-03-01,19,2,7.24,7.29,bulletin_2020_q1.pdf,bulletin_2024_q3.pdf,t
+interest rate,tbill_91,2020-04-01,18,1,7.21,7.21,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-05-01,18,1,7.27,7.27,bulletin_2020_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-06-01,17,1,7.14,7.14,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-07-01,17,1,6.24,6.24,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-08-01,17,1,6.20,6.20,bulletin_2020_q3.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-09-01,16,1,6.29,6.29,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-10-01,16,1,6.49,6.49,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-11-01,16,1,6.69,6.69,bulletin_2020_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2020-12-01,15,1,6.90,6.90,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-01-01,14,1,6.92,6.92,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-02-01,14,1,6.90,6.90,bulletin_2021_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-03-01,13,1,7.03,7.03,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-04-01,13,1,7.10,7.10,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-05-01,13,2,7.14,7.15,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,t
+interest rate,tbill_91,2021-06-01,13,2,6.86,7.03,bulletin_2021_q2.pdf,bulletin_2024_q3.pdf,t
+interest rate,tbill_91,2021-07-01,10,1,6.64,6.64,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-08-01,11,1,6.57,6.57,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-09-01,11,1,6.83,6.83,bulletin_2021_q4.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-10-01,10,1,6.95,6.95,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-11-01,10,1,7.10,7.10,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2021-12-01,10,1,7.26,7.26,bulletin_2022_q1.pdf,bulletin_2024_q3.pdf,f
+interest rate,tbill_91,2022-01-01,12,1,7.34,7.34,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,tbill_91,2022-02-01,12,1,7.25,7.25,bulletin_2022_q1.pdf,bulletin_2025_q1.pdf,f
+interest rate,tbill_91,2022-03-01,11,1,7.28,7.28,bulletin_2022_q2.pdf,bulletin_2025_q1.pdf,f
+interest rate,tbill_91,2022-04-01,12,1,7.50,7.50,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,tbill_91,2022-05-01,12,1,7.75,7.75,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,tbill_91,2022-06-01,12,1,8.01,8.01,bulletin_2022_q2.pdf,bulletin_2025_q2.pdf,f
+interest rate,tbill_91,2022-07-01,12,1,8.40,8.40,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,tbill_91,2022-08-01,12,1,8.77,8.77,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,tbill_91,2022-09-01,12,1,8.95,8.95,bulletin_2022_q4.pdf,bulletin_2025_q3.pdf,f
+interest rate,tbill_91,2022-10-01,13,2,9.127,9.13,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,tbill_91,2022-11-01,13,2,9.237,9.24,bulletin_2022_q4.pdf,bulletin_2025_q4.pdf,f
+interest rate,tbill_91,2022-12-01,12,2,9.369,9.37,bulletin_2023_q1.pdf,bulletin_2025_q4.pdf,f
+interest rate,tbill_91,2023-01-01,13,2,9.538,9.54,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,tbill_91,2023-02-01,13,2,9.655,9.66,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,tbill_91,2023-03-01,13,2,9.907,9.91,bulletin_2023_q1.pdf,bulletin_2026_q1.pdf,f
+interest rate,tbill_91,2023-04-01,13,1,10.28,10.28,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,tbill_91,2023-05-01,13,1,10.83,10.83,bulletin_2023_q2.pdf,bulletin_2026_q2.pdf,f
+interest rate,tbill_91,2023-06-01,12,1,11.90,11.90,bulletin_2023_q3.pdf,bulletin_2026_q2.pdf,f
+interest rate,tbill_91,2023-07-01,13,1,12.35,12.35,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2023-08-01,13,1,13.73,13.73,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2023-09-01,11,1,14.82,14.82,bulletin_2023_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2023-10-01,12,1,15.11,15.11,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2023-11-01,12,1,15.44,15.44,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2023-12-01,12,1,15.98,15.98,bulletin_2023_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-01-01,11,1,16.29,16.29,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-02-01,11,1,16.59,16.59,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-03-01,11,1,16.73,16.73,bulletin_2024_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-04-01,10,1,15.82,15.82,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-05-01,10,1,15.95,15.95,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-06-01,10,1,15.98,15.98,bulletin_2024_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-07-01,9,1,16.00,16.00,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-08-01,9,1,15.78,15.78,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-09-01,9,1,15.72,15.72,bulletin_2024_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-10-01,8,1,14.43,14.43,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2024-11-01,8,2,13.97,13.06,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,t
+interest rate,tbill_91,2024-12-01,8,2,9.89,10.32,bulletin_2024_q4.pdf,bulletin_2026_q3.pdf,t
+interest rate,tbill_91,2025-01-01,7,1,9.63,9.63,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-02-01,7,1,8.94,8.94,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-03-01,7,1,8.79,8.79,bulletin_2025_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-04-01,6,1,8.44,8.44,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-05-01,6,1,8.29,8.29,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-06-01,6,1,8.14,8.14,bulletin_2025_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-07-01,5,1,8.11,8.11,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-08-01,5,1,8.00,8.00,bulletin_2025_q3.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-09-01,4,1,7.91,7.91,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-10-01,4,1,7.81,7.81,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-11-01,4,1,7.78,7.78,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2025-12-01,4,1,7.74,7.74,bulletin_2025_q4.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-01-01,3,1,7.63,7.63,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-02-01,3,1,7.58,7.58,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-03-01,3,1,7.43,7.43,bulletin_2026_q1.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-04-01,2,1,8.04,8.04,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-05-01,2,1,8.39,8.39,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+interest rate,tbill_91,2026-06-01,2,1,8.83,8.83,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Absa,2022-03-31,2,2,287133774.68,287133775,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Absa,2022-06-30,2,2,1048070967,1048070967.25,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Absa,2022-09-30,2,1,1807954659.25,1807954659.25,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Absa,2022-12-31,2,2,2342080704.29,2342080704,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Absa,2023-03-31,2,1,2869647159,2869647159,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Absa,2023-06-30,2,1,3054826212,3054826212,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Absa,2023-09-30,2,1,4327302758,4327302758,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Absa,2023-12-31,2,1,5300590622,5300590622,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Absa,2024-03-31,2,1,8003025037,8003025037,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Absa,2024-06-30,2,1,11090968471,11090968471,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Absa,2024-09-30,2,1,12603308954,12603308954,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Absa,2024-12-31,2,1,14898534768,14898534768,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Absa,2025-03-31,2,1,21502955687,21502955687,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Absa,2025-06-30,2,1,25400504477,25400504477,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Absa,2025-09-30,2,1,27826026172,27826026172,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Absa,2025-12-31,2,1,29082256518,29082256518,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Absa,2026-03-31,2,1,29445586879,29445586879,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,African Alliance,2019-03-31,2,1,2180000000.00,2180000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,African Alliance,2019-06-30,2,1,2240000000.00,2240000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,African Alliance,2019-09-30,2,1,2010000000.00,2010000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,African Alliance,2019-12-31,2,2,2080000000.00,2082475260.29,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,African Alliance,2020-03-31,2,2,1883438617.95,1883438618,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,African Alliance,2020-06-30,2,2,1907382003.96,1907382004,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,African Alliance,2020-09-30,2,2,1785643579,1786102639.67,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,African Alliance,2020-12-31,2,2,1813312805.57,1813312806,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,African Alliance,2021-03-31,2,1,1827715781,1827715781,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,African Alliance,2021-06-30,2,2,1850268377,1850268377.12,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,African Alliance,2021-09-30,2,1,1892659984.43,1892659984.43,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,African Alliance,2021-12-31,2,1,1788430700.24,1788430700.24,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,African Alliance,2022-03-31,2,2,1822062952.43,1822062952,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,African Alliance,2022-06-30,2,2,1743441528,1743441527.94,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,African Alliance,2022-09-30,2,1,1476604702.16,1476604702.16,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,African Alliance,2022-12-31,2,2,1579264634.83,1579264635,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,African Alliance,2023-03-31,2,1,1595782032,1595782032,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,African Alliance,2023-06-30,2,1,1295339902,1295339902,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,African Alliance,2023-09-30,2,1,1290969580,1290969580,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,African Alliance,2023-12-31,2,1,1330793057,1330793057,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,African Alliance,2024-03-31,2,1,1445722173,1445722173,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,African Alliance,2024-06-30,2,1,1503573012,1503573012,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,African Alliance,2024-09-30,2,1,1528310074,1528310074,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,African Alliance,2024-12-31,2,1,1616089445,1616089445,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,African Alliance,2025-03-31,2,1,1637172087,1637172087,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,African Alliance,2025-06-30,2,1,1761032866,1761032866,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,African Alliance,2026-03-31,2,1,1565077071,1565077071,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Alpha Africa,2019-03-31,2,1,100000000.00,100000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Alpha Africa,2019-06-30,2,1,150000000.00,150000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Alpha Africa,2019-09-30,2,1,150000000.00,150000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Alpha Africa,2019-12-31,2,2,160000000.00,164277052.62,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Alpha Africa,2020-03-31,2,1,143393150.00,143393150,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Alpha Africa,2020-06-30,2,2,192444754.64,192444755,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Alpha Africa,2020-09-30,2,2,203370543,203370543.23,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Alpha Africa,2020-12-31,2,2,208053475.30,208053475,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Alpha Africa,2021-03-31,2,1,216354869,216354869,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Alpha Africa,2021-06-30,2,2,221966231,221966230.73,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Alpha Africa,2021-09-30,2,1,221966230.73,221966230.73,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Amana,2019-03-31,2,1,660000000.00,660000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Amana,2019-06-30,2,1,640000000.00,640000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Amana,2019-09-30,2,1,620000000.00,620000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Amana,2019-12-31,2,2,590000000.00,590082612.34,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Amana,2020-03-31,2,2,597221536.65,597221537,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Amana,2020-06-30,2,2,203451468.68,203451469,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Amana,2020-09-30,2,2,221772370,221772370.36,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Amana,2020-12-31,2,2,135388265.57,135388266,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Amana,2021-03-31,2,1,75591843,75591843,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Amana,2021-06-30,2,2,45093991,45093991.29,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Amana,2021-09-30,2,1,37425627.94,37425627.94,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Amana,2021-12-31,2,1,30745035.45,30745035.45,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Amana,2022-03-31,2,2,29480348.94,29480349,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Amana,2022-06-30,2,2,27264011,27264011.28,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Amana,2022-09-30,2,1,27773372.81,27773372.81,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Amana,2022-12-31,2,2,27846697.62,27846698,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Amana,2023-03-31,2,1,26457636,26457636,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Amana,2023-06-30,2,1,26564290,26564290,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Amana,2023-09-30,2,1,26762191,26762191,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Amana,2023-12-31,2,1,25396033,25396033,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Amana,2024-03-31,2,1,25764697,25764697,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Amana,2024-06-30,2,1,25611218,25611218,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Amana,2024-09-30,2,1,27087820,27087820,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Amana,2024-12-31,2,1,27610003,27610003,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Amana,2025-03-31,2,1,28065404,28065404,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Amana,2025-06-30,2,1,27407281,27407281,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Amana,2025-09-30,2,1,27922100,27922100,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Amana,2025-12-31,2,1,29228767,29228767,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Amana,2026-03-31,2,1,21265300,21265300,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Apollo,2019-03-31,2,1,250000000.00,250000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Apollo,2019-06-30,2,1,280000000.00,280000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Apollo,2019-09-30,2,1,480000000.00,480000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Apollo,2019-12-31,2,2,520000000.00,523053791.16,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Apollo,2020-03-31,2,2,471511909.17,471511909,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Apollo,2020-06-30,2,2,498382461.39,498382461,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Apollo,2020-09-30,2,2,549497153,549497152.62,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Apollo,2020-12-31,2,2,587322979.90,587322980,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Apollo,2021-03-31,2,1,685814323,685814323,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Apollo,2021-06-30,2,2,634780199,634780199.32,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Apollo,2021-09-30,2,1,695302333.46,695302333.46,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Apollo,2021-12-31,2,1,716334142.99,716334142.99,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Apollo,2022-03-31,2,2,719226302.65,719226303,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Apollo,2022-06-30,2,2,730472495,730472494.76,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Apollo,2022-09-30,2,1,809492926.14,809492926.14,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Apollo,2022-12-31,2,2,871099691.85,871099692,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Apollo,2023-03-31,2,1,861963882,861963882,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Apollo,2023-06-30,2,1,952571198,952571198,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Apollo,2023-09-30,2,1,1033613432,1033613432,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Apollo,2023-12-31,2,1,1078754321,1078754321,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Apollo,2024-03-31,2,1,1296433919,1296433919,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Apollo,2024-06-30,2,1,1500365630,1500365630,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Apollo,2024-09-30,2,1,2028796763,2028796763,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Apollo,2024-12-31,2,1,2428553797,2428553797,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Apollo,2025-03-31,2,1,2341862799,2341862799,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Apollo,2025-06-30,2,1,3014545651,3014545651,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Apollo,2025-09-30,2,1,3567114596,3567114596,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Apollo,2025-12-31,2,1,4064180476,4064180476,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Apollo,2026-03-31,2,1,3567140889,3567140889,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Arvocap,2024-09-30,2,1,170328403,170328403,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Arvocap,2024-12-31,2,1,537676921,537676921,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Arvocap,2025-03-31,2,1,1450429297,1450429297,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Arvocap,2025-06-30,2,1,2890763732,2890763732,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Arvocap,2025-09-30,2,1,4935894896,4935894896,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Arvocap,2025-12-31,2,1,7945687728,7945687728,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Arvocap,2026-03-31,2,1,11021681934,11021681934,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Britam,2019-03-31,2,1,8670000000.00,8670000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Britam,2019-06-30,2,1,8860000000.00,8860000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Britam,2019-09-30,2,1,8720000000.00,8720000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Britam,2019-12-31,2,2,9780000000.00,9780436953.92,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Britam,2020-03-31,2,2,10004444555.87,10004444556,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Britam,2020-06-30,2,2,10444732063.04,10444732063,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Britam,2020-09-30,2,2,11335114953,11335114952.84,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Britam,2020-12-31,2,2,12304832158.36,12304832158,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Britam,2021-03-31,2,1,14150267061,14150267061,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Britam,2021-06-30,2,2,14429359243,14429359242.64,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Britam,2021-09-30,2,1,14281236002.55,14281236002.55,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Britam,2021-12-31,2,1,14573256623.15,14573256623.15,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Britam,2022-03-31,2,2,14527819730.09,14527819730,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Britam,2022-06-30,2,2,13868326075,13868326075.37,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Britam,2022-09-30,2,1,13439094766.29,13439094766.29,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Britam,2022-12-31,2,2,13317999542.73,13317999543,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Britam,2023-03-31,2,1,13201847439,13201847439,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Britam,2023-06-30,2,1,13684737831,13684737831,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Britam,2023-09-30,2,1,33355817089,33355817089,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Britam,2023-12-31,2,1,31707080884,31707080884,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Britam,2024-03-31,2,1,30029479906,30029479906,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Britam,2024-06-30,2,1,28491488808,28491488808,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Britam,2024-09-30,2,1,27759623021,27759623021,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Britam,2024-12-31,2,1,29283255262,29283255262,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Britam,2025-03-31,2,1,34361231299,34361231299,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Britam,2025-06-30,2,1,41149992034,41149992034,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Britam,2025-09-30,2,1,48063473051,48063473051,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Britam,2025-12-31,2,1,53099994031,53099994031,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Britam,2026-03-31,2,1,61857396056,61857396056,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,CIC,2019-03-31,2,1,22390000000.00,22390000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,CIC,2019-06-30,2,1,24050000000.00,24050000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,CIC,2019-09-30,2,1,27510000000.00,27510000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,CIC,2019-12-31,2,2,29720000000.00,29717301691.08,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,CIC,2020-03-31,2,2,29784605906.74,29784605907,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,CIC,2020-06-30,2,2,36313689267.83,36313689268,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,CIC,2020-09-30,2,2,40524189305,40524189305.15,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,CIC,2020-12-31,2,2,42988077841.51,42988077842,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,CIC,2021-03-31,2,1,44761696066,44761696066,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,CIC,2021-06-30,2,2,47292836199,47292836198.64,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,CIC,2021-09-30,2,1,52191165770.34,52191165770.34,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,CIC,2021-12-31,2,1,56278421595.27,56278421595.27,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,CIC,2022-03-31,2,2,56919089156.67,56919089157,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,CIC,2022-06-30,2,2,57126424653,57126424653.14,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,CIC,2022-09-30,2,1,60579018909.50,60579018909.50,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,CIC,2022-12-31,2,2,61263853632.08,61263853632,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,CIC,2023-03-31,2,1,56970176518,56970176518,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,CIC,2023-06-30,2,1,59588675898,59588675898,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,CIC,2023-09-30,2,1,61169942134,61169942134,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,CIC,2023-12-31,2,1,63331606411,63331606411,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,CIC,2024-03-31,2,1,61916244990,61916244990,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,CIC,2024-06-30,2,1,66802862087,66802862087,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,CIC,2024-09-30,2,1,70321839148,70321839148,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,CIC,2024-12-31,2,1,82497160655,82497160655,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,CIC,2025-03-31,2,1,87542798294,87542798294,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,CIC,2025-06-30,2,1,93365971448,93365971448,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,CIC,2025-09-30,2,1,97708045180,97708045180,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,CIC,2025-12-31,2,1,102043788524,102043788524,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,CIC,2026-03-31,2,1,103168617145,103168617145,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Co-op,2019-12-31,2,2,5000000.000,5258483.60,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Co-op,2020-03-31,2,2,10839136.34,10839136,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Co-op,2020-06-30,2,2,1156355456.85,1156355457,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Co-op,2020-09-30,2,2,1474773881,1474773881.27,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Co-op,2020-12-31,2,2,1007093625.22,1007093625,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Co-op,2021-03-31,2,1,1371864419,1371864419,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Co-op,2021-06-30,2,2,1500874169,1500874169.17,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Co-op,2021-09-30,2,1,2186500884.97,2186500884.97,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Co-op,2021-12-31,2,1,2801034045.80,2801034045.80,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Co-op,2022-03-31,2,2,3294763875.37,3294763875,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Co-op,2022-06-30,2,2,3725418745,3725418744.66,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Co-op,2022-09-30,2,1,3341614662.17,3341614662.17,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Co-op,2022-12-31,2,2,3567387668.64,3567387669,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Co-op,2023-03-31,2,1,4011390465,4011390465,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Co-op,2023-06-30,2,1,4525599264,4525599264,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Co-op,2023-09-30,2,1,4511293520,4511293520,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Co-op,2023-12-31,2,1,5091728699,5091728699,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Co-op,2024-03-31,2,1,6038498496,6038498496,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Co-op,2024-06-30,2,1,8068192940,8068192940,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Co-op,2024-09-30,2,1,10041594575,10041594575,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Co-op,2024-12-31,2,1,13530286638,13530286638,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Co-op,2025-03-31,2,1,17778744626,17778744626,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Co-op,2025-06-30,2,1,21173928105,21173928105,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Co-op,2025-09-30,2,1,22670571750,22670571750,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Co-op,2025-12-31,2,1,24255119346,24255119346,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Co-op,2026-03-31,2,1,25564263558,25564263558,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,CPF,2025-03-31,2,1,319734729,319734729,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,CPF,2025-06-30,2,1,360828400,360828400,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,CPF,2025-09-30,2,1,403625423,403625423,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,CPF,2025-12-31,2,1,3366586965,3366586965,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,CPF,2026-03-31,2,1,5677480339,5677480339,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Cytonn,2019-03-31,2,1,190000000.00,190000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Cytonn,2019-06-30,2,1,300000000.00,300000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Cytonn,2019-09-30,2,1,430000000.00,430000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Cytonn,2019-12-31,2,2,720000000.00,717326950.00,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Cytonn,2020-03-31,2,2,757763449.46,757763449,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Cytonn,2020-06-30,2,1,951566875.00,951566875,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Cytonn,2020-09-30,2,1,1009167951,1009167951.00,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Cytonn,2020-12-31,2,2,819458817.96,819458818,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Cytonn,2021-03-31,2,1,960207378,960207378,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Cytonn,2021-06-30,2,2,771969451,771969451.08,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Cytonn,2021-09-30,2,1,672012333.08,672012333.08,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Cytonn,2021-12-31,2,1,704177015.53,704177015.53,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Cytonn,2022-03-31,2,2,725704222.56,725704223,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Cytonn,2022-06-30,2,2,771385987,771385986.84,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Cytonn,2022-09-30,2,1,795656979.00,795656979.00,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Cytonn,2022-12-31,2,2,774502183.02,774502183,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Cytonn,2023-03-31,2,1,701427257,701427257,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Cytonn,2023-06-30,2,2,705146641,705146641.1,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Cytonn,2023-09-30,2,1,763041120,763041120,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Cytonn,2023-12-31,2,1,866118438,866118438,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Cytonn,2024-03-31,2,1,1027253503,1027253503,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Cytonn,2024-06-30,2,1,1288795120,1288795120,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Cytonn,2024-09-30,2,1,1540395895,1540395895,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Cytonn,2024-12-31,2,1,1700168457,1700168457,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Cytonn,2025-03-31,2,1,2062747031,2062747031,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Cytonn,2025-06-30,2,1,2332037614,2332037614,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Cytonn,2025-09-30,2,1,2571281147,2571281147,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Cytonn,2025-12-31,2,1,2770627286,2770627286,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Cytonn,2026-03-31,2,1,3019771748,3019771748,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Dry Associates,2019-03-31,2,1,1260000000.00,1260000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Dry Associates,2019-06-30,2,1,1450000000.00,1450000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Dry Associates,2019-09-30,2,1,1620000000.00,1620000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Dry Associates,2019-12-31,2,2,1660000000.00,1662439032.09,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Dry Associates,2020-03-31,2,2,1781432418.28,1781432418,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Dry Associates,2020-06-30,2,2,1947926088.14,1947926088,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Dry Associates,2020-09-30,2,2,2133414525,2133414525.34,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Dry Associates,2020-12-31,2,2,2360861302.94,2360861303,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Dry Associates,2021-03-31,2,1,2581903514,2581903514,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Dry Associates,2021-06-30,2,2,2678617926,2678617925.82,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Dry Associates,2021-09-30,2,1,2811499856.76,2811499856.76,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Dry Associates,2021-12-31,2,1,3054364678.04,3054364678.04,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Dry Associates,2022-03-31,2,2,3215748324.54,3215748325,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Dry Associates,2022-06-30,2,2,3611923955,3611923955.15,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Dry Associates,2022-09-30,2,1,3849310520.03,3849310520.03,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Dry Associates,2022-12-31,2,2,3881812698.88,3881812699,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Dry Associates,2023-03-31,2,1,4497857507,4497857507,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Dry Associates,2023-06-30,2,1,4478575957,4478575957,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Dry Associates,2023-09-30,2,1,4585420984,4585420984,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Dry Associates,2023-12-31,2,1,4483936854,4483936854,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Dry Associates,2024-03-31,2,1,4253863598,4253863598,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Dry Associates,2024-06-30,2,1,4269404050,4269404050,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Dry Associates,2024-09-30,2,1,4450518676,4450518676,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Dry Associates,2024-12-31,2,1,5157605895,5157605895,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Dry Associates,2025-03-31,2,1,5729500407,5729500407,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Dry Associates,2025-06-30,2,1,6213619178,6213619178,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Dry Associates,2025-09-30,2,1,7244747058,7244747058,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Dry Associates,2025-12-31,2,1,8089423363,8089423363,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Dry Associates,2026-03-31,2,1,8372776242,8372776242,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Enwealth,2023-06-30,2,1,25456966,25456966,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Enwealth,2023-09-30,2,1,62522793,62522793,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Enwealth,2023-12-31,2,1,184794143,184794143,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Enwealth,2024-03-31,2,1,306167878,306167878,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Enwealth,2024-06-30,2,1,497533058,497533058,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Enwealth,2024-09-30,2,1,690188924,690188924,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Enwealth,2024-12-31,2,1,866797008,866797008,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Enwealth,2025-03-31,2,1,1020674472,1020674472,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Enwealth,2025-06-30,2,1,1289837048,1289837048,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Enwealth,2025-09-30,2,1,1366202799,1366202799,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Enwealth,2025-12-31,2,1,1739995609,1739995609,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Enwealth,2026-03-31,2,1,1990816548,1990816548,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Equity Investment Bank,2019-03-31,2,1,640000000.00,640000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Equity Investment Bank,2019-06-30,2,1,510000000.00,510000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Equity Investment Bank,2019-09-30,2,1,510000000.00,510000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Equity Investment Bank,2019-12-31,2,2,420000000.00,424339300.30,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Equity Investment Bank,2020-03-31,2,2,397048720.50,397048721,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Equity Investment Bank,2020-06-30,2,2,329650563.18,329650563,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Equity Investment Bank,2020-09-30,2,2,317983870,317983870.26,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Equity Investment Bank,2020-12-31,2,2,310822997.78,310822998,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Equity Investment Bank,2021-03-31,2,1,297939086,297939086,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Equity Investment Bank,2021-06-30,2,2,289376419,289376418.83,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Equity Investment Bank,2021-09-30,2,1,277618902.39,277618902.39,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Equity Investment Bank,2021-12-31,2,1,246424358.17,246424358.17,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Equity Investment Bank,2022-03-31,2,2,249573821.22,249573821,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Equity Investment Bank,2022-06-30,2,2,199534342,199534342.36,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Equity Investment Bank,2022-09-30,2,1,189278098.15,189278098.15,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Equity Investment Bank,2022-12-31,2,2,185547035.30,185547035,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Equity Investment Bank,2023-03-31,2,1,185711256,185711256,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Equity Investment Bank,2023-06-30,2,1,174647587,174647587,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Equity Investment Bank,2023-09-30,2,1,170522667,170522667,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Equity Investment Bank,2023-12-31,2,1,143560759,143560759,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Equity Investment Bank,2024-03-31,2,1,144075448,144075448,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Equity Investment Bank,2024-06-30,2,1,137693875,137693875,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Equity Investment Bank,2024-09-30,2,1,138893219,138893219,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Equity Investment Bank,2024-12-31,2,1,119458891,119458891,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Equity Investment Bank,2025-03-31,2,1,117920018,117920018,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Equity Investment Bank,2025-06-30,2,1,115150280,115150280,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Equity Investment Bank,2025-09-30,2,1,114330153,114330153,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Equity Investment Bank,2025-12-31,2,1,110060874,110060874,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Equity Investment Bank,2026-03-31,2,1,105262726,105262726,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Etica,2023-03-31,2,1,5306462,5306462,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Etica,2023-06-30,2,1,54183727,54183727,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Etica,2023-09-30,2,1,131196804,131196804,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Etica,2023-12-31,2,1,275536987,275536987,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Etica,2024-03-31,2,1,1027648603,1027648603,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Etica,2024-06-30,2,1,2560390733,2560390733,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Etica,2024-09-30,2,1,4603790538,4603790538,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Etica,2024-12-31,2,1,6616763972,6616763972,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Etica,2025-03-31,2,1,10172504924,10172504924,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Etica,2025-06-30,2,1,12727156643,12727156643,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Etica,2025-09-30,2,1,14694368442,14694368442,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Etica,2025-12-31,2,1,17620359761,17620359761,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Etica,2026-03-31,2,1,20593548131,20593548131,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Faida,2024-12-31,2,1,927774529,927774529,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Faida,2025-03-31,2,1,2715036823,2715036823,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Faida,2025-06-30,2,1,5753616666,5753616666,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Faida,2025-09-30,2,1,8775414026,8775414026,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Faida,2025-12-31,2,1,9212518165,9212518165,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Faida,2026-03-31,2,1,15751137933,15751137933,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Faulu,2024-06-30,2,1,50666769,50666769,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Faulu,2024-09-30,2,1,239511918,239511918,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Faulu,2024-12-31,2,1,253178033,253178033,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Faulu,2025-03-31,2,1,276638189,276638189,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Faulu,2025-06-30,2,1,287379525,287379525,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Faulu,2025-09-30,2,1,308066931,308066931,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Faulu,2025-12-31,2,1,304872151,304872151,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Faulu,2026-03-31,2,1,299449525,299449525,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,GenAfrica,2022-12-31,2,2,2935609.20,2935609,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,GenAfrica,2023-03-31,2,1,19069889,19069889,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,GenAfrica,2023-06-30,2,1,62894997,62894997,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,GenAfrica,2023-09-30,2,1,212474696,212474696,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,GenAfrica,2023-12-31,2,1,421019634,421019634,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,GenAfrica,2024-03-31,2,1,757471157,757471157,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,GenAfrica,2024-06-30,2,1,1349789037,1349789037,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,GenAfrica,2024-09-30,2,1,1720933328,1720933328,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,GenAfrica,2024-12-31,2,1,2389092535,2389092535,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,GenAfrica,2025-03-31,2,1,2756779525,2756779525,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,GenAfrica,2025-06-30,2,1,2698689873,2698689873,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,GenAfrica,2026-03-31,2,1,4933376924,4933376924,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Genghis,2019-03-31,2,1,460000000.00,460000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Genghis,2019-06-30,2,1,470000000.00,470000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Genghis,2019-09-30,2,1,420000000.00,420000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Genghis,2019-12-31,2,2,470000000.00,465996531.66,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Genghis,2020-03-31,2,2,458860956.43,458860956,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Genghis,2020-06-30,2,2,655418403.41,655418403,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Genghis,2020-09-30,2,2,555954954,555954953.82,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Genghis,2020-12-31,2,2,700030002.25,700030002,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Genghis,2021-03-31,2,1,645527798,645527798,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Genghis,2021-06-30,2,2,683799282,683799281.82,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Genghis,2021-09-30,2,1,561596163.77,561596163.77,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Genghis,2021-12-31,2,1,558487817.52,558487817.52,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Genghis,2022-03-31,2,2,593486678.81,593486679,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Genghis,2022-06-30,2,2,575111704,575111704.12,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Genghis,2022-09-30,2,1,626356324.23,626356324.23,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Genghis,2022-12-31,2,2,608869579.68,608869580,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Genghis,2023-03-31,2,1,620022548,620022548,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Genghis,2023-06-30,2,2,669752474,669752473.6,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Genghis,2023-09-30,2,1,680385610,680385610,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Genghis,2023-12-31,2,1,647458890,647458890,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Genghis,2024-03-31,2,1,613741359,613741359,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Genghis,2024-06-30,2,1,700917880,700917880,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Genghis,2024-09-30,2,1,767884445,767884445,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Genghis,2024-12-31,2,1,776258255,776258255,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Genghis,2025-03-31,2,1,626967739,626967739,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Genghis,2025-06-30,2,1,607526117,607526117,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Genghis,2025-09-30,2,1,583555402,583555402,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Genghis,2025-12-31,2,1,623801655,623801655,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Genghis,2026-03-31,2,1,583989697,583989697,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Gulfcap,2025-03-31,2,1,536698225,536698225,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Gulfcap,2025-06-30,2,1,766419110,766419110,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Gulfcap,2025-09-30,2,1,670481999,670481999,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Gulfcap,2025-12-31,2,2,857270985,856325557,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Gulfcap,2026-03-31,2,1,1399413523,1399413523,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,ICEA Lion,2019-03-31,2,1,7300000000.00,7300000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,ICEA Lion,2019-06-30,2,1,7570000000.00,7570000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,ICEA Lion,2019-09-30,2,1,8010000000.00,8010000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,ICEA Lion,2019-12-31,2,2,8020000000.00,8020370274.35,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,ICEA Lion,2020-03-31,2,2,8040883010.08,8040883010,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,ICEA Lion,2020-06-30,2,2,9801881180.34,9801881180,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,ICEA Lion,2020-09-30,2,2,10636980956,10636980955.54,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,ICEA Lion,2020-12-31,2,2,11520988702.52,11520988703,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,ICEA Lion,2021-03-31,2,1,11843296441,11843296441,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,ICEA Lion,2021-06-30,2,2,12553825762,12553825761.52,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,ICEA Lion,2021-09-30,2,1,12741035533.18,12741035533.18,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,ICEA Lion,2021-12-31,2,1,13350682367.35,13350682367.35,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,ICEA Lion,2022-03-31,2,2,13669246177.44,13669246177,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,ICEA Lion,2022-06-30,2,2,14317681082,14317681082.07,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,ICEA Lion,2022-09-30,2,1,14939034309.78,14939034309.78,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,ICEA Lion,2022-12-31,2,2,14758898582.12,14758898582,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,ICEA Lion,2023-03-31,2,1,14558623042,14558623042,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,ICEA Lion,2023-06-30,2,1,15538054947,15538054947,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,ICEA Lion,2023-09-30,2,1,15797936731,15797936731,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,ICEA Lion,2023-12-31,2,1,15953284269,15953284269,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,ICEA Lion,2024-03-31,2,1,15654820623,15654820623,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,ICEA Lion,2024-06-30,2,1,16746141864,16746141864,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,ICEA Lion,2024-09-30,2,1,16995468448,16995468448,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,ICEA Lion,2024-12-31,2,1,19282580479,19282580479,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,ICEA Lion,2025-03-31,2,1,22263542828,22263542828,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,ICEA Lion,2025-06-30,2,1,22869365707,22869365707,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,ICEA Lion,2025-09-30,2,1,24126682414,24126682414,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,ICEA Lion,2025-12-31,2,1,22914229748,22914229748,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,ICEA Lion,2026-03-31,2,1,23218486496,23218486496,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Jaza,2025-06-30,2,1,4195,4195,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Jaza,2025-09-30,2,1,2119,2119,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Jaza,2025-12-31,2,1,31550,31550,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Jaza,2026-03-31,2,1,44106,44106,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Jubilee,2023-09-30,2,1,689526503,689526503,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Jubilee,2023-12-31,2,1,1274311050,1274311050,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Jubilee,2024-03-31,2,1,1617036075,1617036075,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Jubilee,2024-06-30,2,1,2660423790,2660423790,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Jubilee,2024-09-30,2,1,5072939138,5072939138,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Jubilee,2024-12-31,2,1,8942038765,8942038765,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Jubilee,2025-03-31,2,1,11709818617,11709818617,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Jubilee,2025-06-30,2,1,15264523089,15264523089,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Jubilee,2025-09-30,2,1,18171656141,18171656141,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Jubilee,2025-12-31,2,1,21732595728,21732595728,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Jubilee,2026-03-31,2,1,26914858646,26914858646,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,KCB,2023-03-31,2,1,56330923,56330923,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,KCB,2023-06-30,2,2,344507955,344507955.2,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,KCB,2023-09-30,2,1,612375144,612375144,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,KCB,2023-12-31,2,1,911080529,911080529,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,KCB,2024-03-31,2,1,1555450628,1555450628,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,KCB,2024-06-30,2,1,3053748465,3053748465,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,KCB,2024-09-30,2,1,5544209607,5544209607,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,KCB,2024-12-31,2,1,9321988666,9321988666,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,KCB,2025-03-31,2,1,13323564460,13323564460,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,KCB,2025-06-30,2,1,16380480858,16380480858,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,KCB,2025-09-30,2,1,17589451468,17589451468,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,KCB,2025-12-31,2,1,18904895898,18904895898,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,KCB,2026-03-31,2,1,22036219742,22036219742,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Kibaba,2026-03-31,2,1,46480216,46480216,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Kuza,2023-03-31,2,1,72066720,72066720,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Kuza,2023-06-30,2,2,92141190,111086619,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,t
+scheme,Kuza,2023-09-30,2,1,153730501,153730501,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Kuza,2023-12-31,2,1,200729865,200729865,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Kuza,2024-03-31,2,1,297229255,297229255,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Kuza,2024-06-30,2,1,491098235,491098235,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Kuza,2024-09-30,2,1,803728099,803728099,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Kuza,2024-12-31,2,1,1264886907,1264886907,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Kuza,2025-03-31,2,1,1907629248,1907629248,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Kuza,2025-06-30,2,1,2700029314,2700029314,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Kuza,2025-09-30,2,1,3266403392,3266403392,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Kuza,2025-12-31,2,1,3714585819,3714585819,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Kuza,2026-03-31,2,1,4271074922,4271074922,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Lofty-Corban,2023-09-30,2,1,245671042,245671042,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Lofty-Corban,2023-12-31,2,1,459066407,459066407,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Lofty-Corban,2024-03-31,2,1,908781671,908781671,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Lofty-Corban,2024-06-30,2,1,1318131962,1318131962,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Lofty-Corban,2024-09-30,2,1,2166711294,2166711294,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Lofty-Corban,2024-12-31,2,1,2889475861,2889475861,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Lofty-Corban,2025-03-31,2,1,3668125522,3668125522,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Lofty-Corban,2025-06-30,2,1,4102814488,4102814488,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Lofty-Corban,2026-03-31,2,1,5186749244,5186749244,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Madison,2019-03-31,2,1,1380000000.00,1380000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Madison,2019-06-30,2,1,1460000000.00,1460000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Madison,2019-09-30,2,1,1590000000.00,1590000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Madison,2019-12-31,2,2,1590000000.00,1594606007.24,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Madison,2020-03-31,2,2,1371958289.22,1371958289,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Madison,2020-06-30,2,2,1480965814.36,1480965814,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Madison,2020-09-30,2,2,1611455651,1611455651.42,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Madison,2020-12-31,2,2,1928631594.09,1928631594,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Madison,2021-03-31,2,1,1896786134,1896786134,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Madison,2021-06-30,2,2,1972079023,1972079022.57,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Madison,2021-09-30,2,1,2187293771.28,2187293771.28,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Madison,2021-12-31,2,1,2660151904.56,2660151904.56,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Madison,2022-03-31,2,2,2794589211.62,2794589212,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Madison,2022-06-30,2,2,2734331129,2734331129.02,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Madison,2022-09-30,2,1,2806811971.59,2806811971.59,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Madison,2022-12-31,2,2,2923186216.08,2923186216,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Madison,2023-03-31,2,1,3565374468,3565374468,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Madison,2023-06-30,2,1,4645756213,4645756213,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Madison,2023-09-30,2,1,5058538892,5058538892,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Madison,2023-12-31,2,1,5564049454,5564049454,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Madison,2024-03-31,2,1,5934515948,5934515948,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Madison,2024-06-30,2,1,6791796756,6791796756,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Madison,2024-09-30,2,1,7370550413,7370550413,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Madison,2024-12-31,2,1,8361109197,8361109197,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Madison,2025-03-31,2,1,9842273896,9842273896,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Madison,2025-06-30,2,1,11666560028,11666560028,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Madison,2025-09-30,2,1,13780488082,13780488082,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Madison,2025-12-31,2,1,15902336429,15902336429,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Madison,2026-03-31,2,1,17754720395,17754720395,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Mali,2023-03-31,2,1,877439258,877439258,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Mali,2023-06-30,2,1,1127979185,1127979185,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Mali,2023-09-30,2,1,1288338235,1288338235,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Mali,2023-12-31,2,1,1441755452,1441755452,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Mali,2024-03-31,2,1,1828098766,1828098766,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Mali,2024-06-30,2,1,2393904690,2393904690,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Mali,2024-09-30,2,1,2764743168,2764743168,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Mali,2024-12-31,2,1,2796395143,2796395143,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Mali,2025-03-31,2,1,2317121351,2317121351,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Mali,2025-06-30,2,1,2391009822,2391009822,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Mali,2025-09-30,2,1,2286341445,2286341445,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Mali,2025-12-31,2,1,2269060696,2269060696,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Mali,2026-03-31,2,1,2213054816,2213054816,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Mayfair,2023-09-30,2,1,13507684,13507684,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Mayfair,2023-12-31,2,1,17005158,17005158,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Mayfair,2024-03-31,2,1,27978973,27978973,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Mayfair,2024-06-30,2,1,48909499,48909499,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Mayfair,2024-09-30,2,1,62468194,62468194,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Mayfair,2024-12-31,2,1,117708217,117708217,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Mayfair,2025-03-31,2,1,306524822,306524822,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Mayfair,2025-06-30,2,1,737292647,737292647,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Mayfair,2025-09-30,2,1,2377319502,2377319502,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Mayfair,2025-12-31,2,1,3744178221,3744178221,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Mayfair,2026-03-31,2,1,3855747867,3855747867,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Nabo,2019-03-31,2,1,890000000.00,890000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Nabo,2019-06-30,2,1,930000000.00,930000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Nabo,2019-09-30,2,1,1110000000.00,1110000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Nabo,2019-12-31,2,2,1160000000.00,1157854845.17,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Nabo,2020-03-31,2,2,940978511.29,1106416194,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,t
+scheme,Nabo,2020-06-30,2,2,1284417567.08,1284417567,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Nabo,2020-09-30,2,1,1456360183,1456360183.00,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Nabo,2020-12-31,2,2,1654808132.42,1654808132,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Nabo,2021-03-31,2,1,1778709733,1778709733,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Nabo,2021-06-30,2,2,2446054999,2446054999.25,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Nabo,2021-09-30,2,1,2378732808.67,2378732808.67,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Nabo,2021-12-31,2,1,2398283949.78,2398283949.78,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Nabo,2022-03-31,2,2,2719602639.08,2719602639,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Nabo,2022-06-30,2,2,3016003574,3016003573.55,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Nabo,2022-09-30,2,1,3158729760.10,3158729760.10,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Nabo,2022-12-31,2,2,3291370361.28,3291370361,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Nabo,2023-03-31,2,1,3943230979,3943230979,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Nabo,2023-06-30,2,1,4028176415,4028176415,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Nabo,2023-09-30,2,1,4266460863,4266460863,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Nabo,2023-12-31,2,1,4495150577,4495150577,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Nabo,2024-03-31,2,1,4707296855,4707296855,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Nabo,2024-06-30,2,1,5645024293,5645024293,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Nabo,2024-09-30,2,1,5954503126,5954503126,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Nabo,2024-12-31,2,1,6909431974,6909431974,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Nabo,2025-03-31,2,1,7902164002,7902164002,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Nabo,2025-06-30,2,1,8474262962,8474262962,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Nabo,2025-09-30,2,1,9798179461,9798179461,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Nabo,2025-12-31,2,1,12000805860,12000805860,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Nabo,2026-03-31,2,1,13684079188,13684079188,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,NCBA,2019-03-31,2,1,5900000000.00,5900000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,NCBA,2019-06-30,2,1,6330000000.00,6330000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,NCBA,2019-09-30,2,1,6950000000.00,6950000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,NCBA,2019-12-31,2,2,7190000000.00,7194761205.30,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,NCBA,2020-03-31,2,2,7724844594.42,7724844594,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,NCBA,2020-06-30,2,2,9262975394.95,9262975395,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,NCBA,2020-09-30,2,2,11040022398,11040022398.45,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,NCBA,2020-12-31,2,2,12543241968.56,12543241969,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,NCBA,2021-03-31,2,1,13609413112,13609413112,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,NCBA,2021-06-30,2,2,14813958872,14813958871.53,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,NCBA,2021-09-30,2,1,16608281221.58,16608281221.58,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,NCBA,2021-12-31,2,1,18002982624.99,18002982624.99,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,NCBA,2022-03-31,2,2,19757198916.60,19757198917,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,NCBA,2022-06-30,2,2,20152140567,20152140566.86,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,NCBA,2022-09-30,2,1,23081960392.98,23081960392.98,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,NCBA,2022-12-31,2,2,25341980464.67,25341980465,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,NCBA,2023-03-31,2,1,27739722440,27739722440,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,NCBA,2023-06-30,2,1,30662295109,30662295109,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,NCBA,2023-09-30,2,1,32278163400,32278163400,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,NCBA,2023-12-31,2,1,30934377888,30934377888,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,NCBA,2024-03-31,2,1,31287766195,31287766195,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,NCBA,2024-06-30,2,1,33172426719,33172426719,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,NCBA,2024-09-30,2,1,33065929649,33065929649,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,NCBA,2024-12-31,2,1,39331051765,39331051765,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,NCBA,2025-03-31,2,1,49952934083,49952934083,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,NCBA,2025-06-30,2,1,56501606086,56501606086,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,NCBA,2025-09-30,2,1,54202506245,54202506245,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,NCBA,2025-12-31,2,1,52350284304,52350284304,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,NCBA,2026-03-31,2,1,54294581715,54294581715,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Old Mutual,2019-03-31,2,1,6700000000.00,6700000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Old Mutual,2019-06-30,2,1,6400000000.00,6400000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Old Mutual,2019-09-30,2,1,6280000000.00,6280000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Old Mutual,2019-12-31,2,2,6250000000.00,6245846163.12,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Old Mutual,2020-03-31,2,2,6133068125.41,6133068125,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Old Mutual,2020-06-30,2,2,6128962290.15,6128962290,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Old Mutual,2020-09-30,2,2,6131029672,6131029671.56,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Old Mutual,2020-12-31,2,2,6131290016.16,6131290016,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Old Mutual,2021-03-31,2,1,6168482032,6168482032,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Old Mutual,2021-06-30,2,2,6292005277,6292005276.79,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Old Mutual,2021-09-30,2,1,6522616066.05,6522616066.05,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Old Mutual,2021-12-31,2,1,6655012282.21,6655012282.21,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Old Mutual,2022-03-31,2,2,6713219637.31,6713219637,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Old Mutual,2022-06-30,2,2,6883618018,6883618017.82,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Old Mutual,2022-09-30,2,1,7363282885.26,7363282885.26,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Old Mutual,2022-12-31,2,2,7570497252.79,7570497253,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Old Mutual,2023-03-31,2,1,8035613630,8035613630,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Old Mutual,2023-06-30,2,1,8595803420,8595803420,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Old Mutual,2023-09-30,2,1,9848656153,9848656153,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Old Mutual,2023-12-31,2,1,10661812109,10661812109,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Old Mutual,2024-03-31,2,1,11831662550,11831662550,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Old Mutual,2024-06-30,2,1,12389100981,12389100981,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Old Mutual,2024-09-30,2,1,13326151918,13326151918,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Old Mutual,2024-12-31,2,1,14102035825,14102035825,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Old Mutual,2025-03-31,2,1,17450505013,17450505013,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Old Mutual,2025-06-30,2,1,23451452244,23451452244,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Old Mutual,2026-03-31,2,1,34949481280,34949481280,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Orient,2022-03-31,2,2,257446045.82,257446046,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Orient,2022-06-30,2,2,261972522,261972522.26,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Orient,2022-09-30,2,1,247917167.73,247917167.73,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Orient,2022-12-31,2,2,247969279.02,247969279,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Orient,2023-03-31,2,1,252182462,252182462,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Orient,2023-06-30,2,1,259780624,259780624,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Orient,2023-09-30,2,1,254303217,254303217,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Orient,2023-12-31,2,1,258353295,258353295,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Orient,2024-03-31,2,1,262542361,262542361,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Orient,2024-06-30,2,1,261031214,261031214,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Orient,2024-09-30,2,1,266695237,266695237,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Orient,2024-12-31,2,1,296873238,296873238,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Orient,2025-03-31,2,1,564756284,564756284,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Orient,2025-06-30,2,1,692299265,692299265,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Orient,2025-09-30,2,1,840149095,840149095,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Orient,2025-12-31,2,1,631326461,631326461,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Orient,2026-03-31,2,1,585190642,585190642,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Sanlam,2019-03-31,2,1,1690000000.00,1690000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Sanlam,2019-06-30,2,1,1670000000.00,1670000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Sanlam,2019-09-30,2,1,2000000000.00,2000000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Sanlam,2019-12-31,2,2,2740000000.00,2735415052.41,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Sanlam,2020-03-31,2,2,3320197245.56,3320197246,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Sanlam,2020-06-30,2,2,4328532214.04,4328532214,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Sanlam,2020-09-30,2,2,5735411524,5735411524.29,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Sanlam,2020-12-31,2,2,6279753600.16,6279753600,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Sanlam,2021-03-31,2,1,6758672941,6758672941,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Sanlam,2021-06-30,2,2,7631107775,7631107774.62,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Sanlam,2021-09-30,2,1,8116947617.27,8116947617.27,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Sanlam,2021-12-31,2,1,8610732533.75,8610732533.75,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Sanlam,2022-03-31,2,2,10205108881.30,10205108881,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Sanlam,2022-06-30,2,2,12676345098,12676345097.77,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Sanlam,2022-09-30,2,1,14542644549.36,14542644549.36,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Sanlam,2022-12-31,2,2,15841569946.58,15841569947,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Sanlam,2023-03-31,2,1,16915206691,16915206691,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Sanlam,2023-06-30,2,1,18176956228,18176956228,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Sanlam,2023-09-30,2,1,20969540408,20969540408,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Sanlam,2023-12-31,2,1,25126658990,25126658990,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Sanlam,2024-03-31,2,1,29699248434,29699248434,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Sanlam,2024-06-30,2,1,37623005073,37623005073,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Sanlam,2024-09-30,2,1,46848910232,46848910232,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Sanlam,2024-12-31,2,1,62749948766,62749948766,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Sanlam,2025-03-31,2,1,90217688306,90217688306,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Sanlam,2025-06-30,2,1,113652623208,113652623208,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Sanlam,2025-09-30,2,1,130508266338,130508266338,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Sanlam,2025-12-31,2,1,144310234841,144310234841,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Sanlam,2026-03-31,2,1,161017593553,161017593553,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Stanbic,2024-09-30,2,1,338171407,338171407,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Stanbic,2024-12-31,2,1,2437553264,2437553264,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Stanbic,2025-03-31,2,1,4033004898,4033004898,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Stanbic,2025-06-30,2,1,4349547817,4349547817,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Stanbic,2025-09-30,2,1,4481492209,4481492209,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Stanbic,2025-12-31,2,1,5294994790,5294994790,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Stanbic,2026-03-31,2,1,5858136405,5858136405,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Standard Investment Bank,2024-09-30,2,1,34231824887,34231824887,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Standard Investment Bank,2024-12-31,2,1,41697015698,41697015698,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Standard Investment Bank,2025-03-31,2,1,56841547985,56841547985,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Standard Investment Bank,2025-06-30,2,1,77036004677,77036004677,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Standard Investment Bank,2026-03-31,2,1,153153595139,153153595139,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Stanlib,2019-03-31,2,1,2200000000.00,2200000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Stanlib,2019-06-30,2,1,1980000000.00,1980000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Stanlib,2019-09-30,2,1,1920000000.00,1920000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Stanlib,2019-12-31,2,2,1920000000.00,1917089048.18,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,Stanlib,2020-03-31,2,2,1419502469.85,1419502470,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Taifa,2024-09-30,2,1,11839015,11839015,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Taifa,2024-12-31,2,1,52338313,52338313,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Taifa,2025-03-31,2,1,86024339,86024339,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Taifa,2025-06-30,2,1,158295501,158295501,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Taifa,2025-09-30,2,1,237091865,237091865,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Taifa,2025-12-31,2,1,291774226,291774226,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Taifa,2026-03-31,2,1,295203601,295203601,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,__total__,2019-03-31,2,1,63780000000.00,63780000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,__total__,2019-06-30,2,1,66320000000.00,66320000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,__total__,2019-09-30,2,1,71400000000.0,71400000000.0,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,__total__,2019-12-31,2,2,76100000000.00,76098353091.34,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,f
+scheme,__total__,2020-03-31,2,2,76344304171.40,76509778272.42,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,t
+scheme,__total__,2020-06-30,2,2,88095105789.18,88095105789,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,__total__,2020-09-30,2,2,97998601607,97998549399,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,__total__,2020-12-31,2,2,104714877486,104714877487,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,__total__,2021-03-31,2,1,111085289899,111085289899,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,__total__,2021-06-30,2,2,117771817969,117771817966.45,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,__total__,2021-09-30,2,1,126047735882.16,126047735882.16,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,__total__,2021-12-31,2,1,134668490784.73,134668490784.73,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,__total__,2022-03-31,2,2,140666984795.10,140666984796,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,__total__,2022-06-30,2,2,145767496720,145767496721.17,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,__total__,2022-09-30,2,1,155568506453.18,155568506453.18,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,__total__,2022-12-31,2,2,161004846353.40,161004846353,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,__total__,2023-03-31,2,1,164276028462,164276028462,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,__total__,2023-06-30,2,2,175966720873,175985666302,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,__total__,2023-09-30,2,1,206660193500,206660193500,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,__total__,2023-12-31,2,1,215054231777,215054231777,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,__total__,2024-03-31,2,2,225361358760,225360539498,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,__total__,2024-06-30,2,1,254059658387,254059658387,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,__total__,2024-09-30,2,1,316378602240,316378602240,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,__total__,2024-12-31,2,2,389152864439,389152818813,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,__total__,2025-03-31,2,1,496214799724,496214799724,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,__total__,2025-06-30,2,1,596343698236,596343698236.00,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,__total__,2026-03-31,2,2,851708510285,851684963225,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,VCG,2026-03-31,2,1,115230166,115230166,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Wanafunzi,2020-06-30,2,2,161358.64,161359,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Wanafunzi,2020-09-30,2,2,672627,161358.64,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Wanafunzi,2020-12-31,2,2,534193.18,534193,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Wanafunzi,2021-03-31,2,1,551743,551743,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Wanafunzi,2021-06-30,2,2,573000,573000.11,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Wanafunzi,2021-09-30,2,1,573000.11,573000.11,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Wanafunzi,2021-12-31,2,1,598123.31,598123.31,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Wanafunzi,2022-03-31,2,2,660782.36,660782,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Wanafunzi,2022-06-30,2,2,676684,676684.39,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Wanafunzi,2022-09-30,2,1,683437.92,683437.92,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Wanafunzi,2022-12-31,2,2,701492.18,701492,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Wanafunzi,2023-03-31,2,1,716887,716887,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Wanafunzi,2023-06-30,2,1,738773,738773,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Wanafunzi,2023-09-30,2,1,760643,760643,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Wanafunzi,2023-12-31,2,1,788060,788060,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Wanafunzi,2024-03-31,2,1,819262,819262,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Wanafunzi,2024-06-30,2,1,852143,852143,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Wanafunzi,2024-09-30,2,1,885386,885386,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Wanafunzi,2024-12-31,2,1,906738,906738,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Wanafunzi,2025-03-31,2,1,923725,923725,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Wanafunzi,2025-06-30,2,1,907854,907854,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Wanafunzi,2026-03-31,2,1,960311,960311,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Xeno,2024-06-30,2,1,16120446,16120446,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Xeno,2024-09-30,2,1,13015966,13015966,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Xeno,2024-12-31,2,1,14894089,14894089,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Xeno,2025-03-31,2,1,17250138,17250138,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Xeno,2025-06-30,2,1,18372875,18372875,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Xeno,2025-09-30,2,1,27001175,27001175,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Xeno,2025-12-31,2,1,24762562,24762562,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Xeno,2026-03-31,2,1,22542644,22542644,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Ziidi,2024-12-31,2,1,1713352979,1713352979,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Ziidi,2025-03-31,2,1,7376380440,7376380440,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Ziidi,2025-06-30,2,1,10223213648,10223213648,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Ziidi,2025-09-30,2,2,12628043970,12600405945,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,t
+scheme,Ziidi,2025-12-31,2,2,15368017765,15436244489,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,t
+scheme,Ziidi,2026-03-31,2,1,18336661730,18336661730,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f
+scheme,Zimele,2019-03-31,2,1,940000000.00,940000000.00,bulletin_2019_q2.pdf,bulletin_2019_q3.pdf,f
+scheme,Zimele,2019-06-30,2,1,1010000000.00,1010000000.00,bulletin_2019_q3.pdf,bulletin_2019_q4.pdf,f
+scheme,Zimele,2019-09-30,2,1,1060000000.00,1060000000.00,bulletin_2019_q4.pdf,bulletin_2020_q1.pdf,f
+scheme,Zimele,2019-12-31,2,2,1590000000.00,1099422836.51,bulletin_2020_q1.pdf,bulletin_2020_q2.pdf,t
+scheme,Zimele,2020-03-31,2,2,1102311568.17,1102311568,bulletin_2020_q2.pdf,bulletin_2020_q3.pdf,f
+scheme,Zimele,2020-06-30,2,2,1206210563.49,1206210563,bulletin_2020_q3.pdf,bulletin_2020_q4.pdf,f
+scheme,Zimele,2020-09-30,2,2,1275785511,1275785511.08,bulletin_2020_q4.pdf,bulletin_2021_q1.pdf,f
+scheme,Zimele,2020-12-31,2,2,1420375006.97,1420375007,bulletin_2021_q1.pdf,bulletin_2021_q2.pdf,f
+scheme,Zimele,2021-03-31,2,1,1454495625,1454495625,bulletin_2021_q2.pdf,bulletin_2021_q3.pdf,f
+scheme,Zimele,2021-06-30,2,2,1663271774,1663271773.59,bulletin_2021_q3.pdf,bulletin_2021_q4.pdf,f
+scheme,Zimele,2021-09-30,2,1,1663271773.59,1663271773.59,bulletin_2021_q4.pdf,bulletin_2022_q1.pdf,f
+scheme,Zimele,2021-12-31,2,1,1992528471.13,1992528471.13,bulletin_2022_q1.pdf,bulletin_2022_q2.pdf,f
+scheme,Zimele,2022-03-31,2,2,2165823315.62,2165823316,bulletin_2022_q2.pdf,bulletin_2022_q3.pdf,f
+scheme,Zimele,2022-06-30,2,2,2297353584,2297353584.56,bulletin_2022_q3.pdf,bulletin_2022_q4.pdf,f
+scheme,Zimele,2022-09-30,2,1,2485286058.73,2485286058.73,bulletin_2022_q4.pdf,bulletin_2023_q1.pdf,f
+scheme,Zimele,2022-12-31,2,2,2605473080.57,2605473081,bulletin_2023_q1.pdf,bulletin_2023_q2.pdf,f
+scheme,Zimele,2023-03-31,2,1,2692860911,2692860911,bulletin_2023_q2.pdf,bulletin_2023_q3.pdf,f
+scheme,Zimele,2023-06-30,2,1,2835792480,2835792480,bulletin_2023_q3.pdf,bulletin_2023_q4.pdf,f
+scheme,Zimele,2023-09-30,2,1,2861418705,2861418705,bulletin_2023_q4.pdf,bulletin_2024_q1.pdf,f
+scheme,Zimele,2023-12-31,2,1,2867432943,2867432943,bulletin_2024_q1.pdf,bulletin_2024_q2.pdf,f
+scheme,Zimele,2024-03-31,2,1,2862720400,2862720400,bulletin_2024_q2.pdf,bulletin_2024_q3.pdf,f
+scheme,Zimele,2024-06-30,2,1,3109689570,3109689570,bulletin_2024_q3.pdf,bulletin_2024_q4.pdf,f
+scheme,Zimele,2024-09-30,2,1,2906851355,2906851355,bulletin_2024_q4.pdf,bulletin_2025_q1.pdf,f
+scheme,Zimele,2024-12-31,2,1,3244967865,3244967865,bulletin_2025_q1.pdf,bulletin_2025_q2.pdf,f
+scheme,Zimele,2025-03-31,2,1,3454558194,3454558194,bulletin_2025_q2.pdf,bulletin_2025_q3.pdf,f
+scheme,Zimele,2025-06-30,2,1,3736625903,3736625903,bulletin_2025_q3.pdf,bulletin_2025_q4.pdf,f
+scheme,Zimele,2025-09-30,2,1,3988504188,3988504188,bulletin_2025_q4.pdf,bulletin_2026_q1.pdf,f
+scheme,Zimele,2025-12-31,2,1,4332174964,4332174964,bulletin_2026_q1.pdf,bulletin_2026_q2.pdf,f
+scheme,Zimele,2026-03-31,2,1,4959765295,4959765295,bulletin_2026_q2.pdf,bulletin_2026_q3.pdf,f

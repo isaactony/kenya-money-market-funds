@@ -1,0 +1,67 @@
+version: 2
+
+models:
+  - name: mart_industry_quarterly
+    description: The unit trust industry each quarter, total and split by fund type, from the CIS reports.
+    columns:
+      - name: quarter_end
+        tests: [unique, not_null]
+      - name: total_aum_bn
+        tests: [not_null]
+    tests:
+      - row_count_at_least: {minimum: 33}
+
+  - name: mart_scheme_quarterly
+    description: Each scheme's assets at each quarter end, from the CMA's statistical bulletins.
+    tests:
+      - unique_combination: {columns: [quarter_end, scheme]}
+      - row_count_at_least: {minimum: 900}
+    columns:
+      - name: aum_bn
+        tests: [not_null]
+      - name: scheme
+        tests:
+          - not_null
+          - scheme_matched
+
+  - name: mart_concentration
+    columns:
+      - name: quarter_end
+        tests: [unique, not_null]
+
+  - name: mart_mmf_funds
+    description: Every money market fund in the quarters the CMA printed a fund-by-fund table.
+    tests:
+      - unique_combination: {columns: [quarter_end, fund, source_report]}
+    columns:
+      - name: currency
+        tests:
+          - accepted_values: {values: ['KES', 'USD']}
+
+  - name: mart_rates_monthly
+    columns:
+      - name: month
+        tests: [unique, not_null]
+
+  - name: mart_mmf_yields
+    tests:
+      - unique_combination: {columns: [report_period, currency]}
+      - row_count_at_least: {minimum: 10}
+
+  - name: mart_asset_mix
+    tests:
+      - unique_combination: {columns: [quarter_end, asset_class]}
+
+  - name: mart_restatements
+    tests:
+      - unique_combination: {columns: [dataset, item, period]}
+
+  - name: mart_checks
+    columns:
+      - name: status
+        tests:
+          - accepted_values: {values: ['pass', 'explained']}
+
+  - name: mart_source_coverage
+    tests:
+      - unique_combination: {columns: [quarter_end, dataset]}
